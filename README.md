@@ -1,5 +1,7 @@
 # Employee Engagement & Burnout Diagnostics
 
+
+**Live dashboard:** [Open the Employee Engagement Dashboard](https://employee-engagement-analytics-amalrs3000.streamlit.app/)
 A Streamlit dashboard and exploratory analysis project for engagement, satisfaction, workload, work-life balance, and career-stage signals.
 
 ## Dashboard features
