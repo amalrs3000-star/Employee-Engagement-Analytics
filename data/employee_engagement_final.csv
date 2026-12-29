@@ -1,0 +1,1471 @@
+Age,Department,JobRole,JobLevel,BusinessTravel,OverTime,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,Attrition,Engagement_Score,Burnout_Risk_Score,Burnout_Risk_Level,Company_Tenure_Group,Current_Role_Tenure_Group,Commute_Group
+41,Sales,Sales Executive,2,Travel_Rarely,Yes,1,6,4,0,1,50.0,2,High,6-10 Years,3-5 Years,Short Commute
+49,Research & Development,Research Scientist,2,Travel_Frequently,No,3,10,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+37,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,0,0,0,1,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,8,7,3,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2,7,7,3,0,83.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+59,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,1,0,0,0,41.67,2,High,0-2 Years,0-2 Years,Short Commute
+30,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+38,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,9,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,7,7,7,0,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,4,0,0,50.0,0,Low,3-5 Years,3-5 Years,Long Commute
+29,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,3,9,5,0,0,75.0,1,Medium,6-10 Years,3-5 Years,Long Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,2,4,0,58.33,1,Medium,3-5 Years,0-2 Years,Long Commute
+34,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,1,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,4,2,0,1,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+29,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,10,9,8,0,50.0,0,Low,6-10 Years,6-10 Years,Long Commute
+32,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,6,2,0,0,58.33,2,High,6-10 Years,0-2 Years,Short Commute
+22,Research & Development,Laboratory Technician,1,Non-Travel,Yes,2,1,0,0,0,83.33,2,High,0-2 Years,0-2 Years,Long Commute
+53,Sales,Manager,4,Travel_Rarely,No,3,25,8,3,0,50.0,0,Low,Above 20 Years,6-10 Years,Short Commute
+38,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,3,2,1,0,83.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+24,Research & Development,Manufacturing Director,2,Non-Travel,No,2,4,2,1,0,66.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+36,Sales,Sales Representative,1,Travel_Rarely,No,3,5,3,0,1,33.33,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Research & Development,Research Director,3,Travel_Rarely,No,3,12,6,2,0,41.67,0,Low,11-20 Years,6-10 Years,Short Commute
+21,Research & Development,Research Scientist,1,Travel_Rarely,No,3,0,0,0,0,83.33,0,Low,0-2 Years,0-2 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,1,1,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+53,Research & Development,Manager,5,Travel_Rarely,No,2,14,13,4,0,75.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+32,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,10,2,6,1,16.67,1,Medium,6-10 Years,0-2 Years,Long Commute
+42,Sales,Sales Executive,2,Travel_Rarely,No,3,9,7,4,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+44,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,22,6,5,0,58.33,0,Low,Above 20 Years,6-10 Years,Short Commute
+46,Sales,Manager,5,Travel_Rarely,No,2,2,2,2,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,1,0,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+44,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,4,4,2,1,0,91.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,10,0,1,0,50.0,0,Low,6-10 Years,0-2 Years,Short Commute
+39,Sales,Sales Representative,2,Travel_Rarely,No,4,1,0,0,1,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+24,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,2,0,2,1,50.0,2,High,0-2 Years,0-2 Years,Short Commute
+43,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,3,1,0,91.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+50,Sales,Sales Representative,1,Travel_Rarely,Yes,3,3,2,0,1,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+35,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+36,Research & Development,Research Scientist,1,Travel_Rarely,Yes,4,1,1,0,0,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Frequently,No,3,5,3,1,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,0,0,1,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+27,Sales,Sales Executive,3,Travel_Frequently,No,3,9,8,1,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,12,8,3,0,83.33,0,Low,11-20 Years,6-10 Years,Short Commute
+41,Research & Development,Research Director,5,Travel_Rarely,No,3,22,15,15,1,66.67,0,Low,Above 20 Years,Above 10 Years,Long Commute
+34,Sales,Sales Executive,2,Non-Travel,No,3,9,5,8,0,58.33,0,Low,6-10 Years,3-5 Years,Long Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+46,Sales,Sales Executive,2,Travel_Frequently,Yes,3,9,6,0,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,100.0,0,Low,0-2 Years,0-2 Years,Short Commute
+48,Research & Development,Laboratory Technician,3,Travel_Rarely,Yes,3,1,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,2,2,2,1,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+44,Sales,Sales Executive,2,Travel_Rarely,Yes,2,4,3,1,0,41.67,2,High,3-5 Years,3-5 Years,Short Commute
+35,Research & Development,Healthcare Representative,3,Non-Travel,Yes,3,4,0,2,0,41.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+26,Sales,Sales Executive,2,Travel_Rarely,Yes,2,2,2,0,0,66.67,2,High,0-2 Years,0-2 Years,Long Commute
+33,Research & Development,Research Director,3,Travel_Frequently,Yes,3,15,14,8,0,58.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+35,Sales,Sales Executive,3,Travel_Frequently,No,2,9,8,1,0,50.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,2,2,2,0,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+31,Research & Development,Laboratory Technician,2,Travel_Rarely,No,2,7,7,1,0,91.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4,7,5,0,0,41.67,0,Low,6-10 Years,3-5 Years,Short Commute
+32,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,9,8,7,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+38,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,10,3,9,0,91.67,0,Low,6-10 Years,3-5 Years,Long Commute
+50,Research & Development,Research Director,5,Travel_Rarely,Yes,2,27,3,13,0,58.33,2,High,Above 20 Years,3-5 Years,Short Commute
+59,Sales,Sales Executive,3,Travel_Rarely,No,2,21,16,7,0,41.67,1,Medium,Above 20 Years,Above 10 Years,Long Commute
+36,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,17,14,12,0,58.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+55,Research & Development,Manager,4,Travel_Rarely,Yes,3,5,0,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,6,5,0,0,41.67,0,Low,6-10 Years,3-5 Years,Long Commute
+45,Research & Development,Research Scientist,3,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Frequently,No,2,3,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,1,0,0,1,50.0,2,High,0-2 Years,0-2 Years,Short Commute
+59,Sales,Sales Executive,2,Travel_Frequently,No,2,4,3,1,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,4,0,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,1,1,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+32,Research & Development,Research Scientist,2,Travel_Rarely,No,3,10,4,0,0,41.67,0,Low,6-10 Years,3-5 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+31,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,11,7,1,0,83.33,0,Low,11-20 Years,6-10 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Rarely,No,3,15,13,2,0,33.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+45,Research & Development,Research Director,3,Travel_Rarely,Yes,4,0,0,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+37,Research & Development,Research Director,3,Travel_Rarely,No,4,5,2,0,0,33.33,0,Low,3-5 Years,0-2 Years,Short Commute
+46,Human Resources,Human Resources,2,Travel_Rarely,Yes,3,4,2,0,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,2,10,8,3,0,75.0,2,High,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Rarely,No,3,6,4,0,0,33.33,0,Low,6-10 Years,3-5 Years,Short Commute
+55,Sales,Sales Executive,3,Travel_Rarely,No,3,1,0,1,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Research Scientist,2,Non-Travel,Yes,3,13,11,1,0,58.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+34,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,5,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+56,Research & Development,Manufacturing Director,3,Travel_Rarely,No,2,6,4,0,0,50.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+23,Sales,Sales Representative,1,Travel_Rarely,No,3,0,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+51,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,2,0,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,11,10,10,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+46,Sales,Sales Executive,3,Travel_Rarely,No,3,9,8,4,1,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+40,Research & Development,Healthcare Representative,4,Travel_Frequently,No,2,22,3,11,0,58.33,1,Medium,Above 20 Years,3-5 Years,Short Commute
+51,Sales,Sales Executive,2,Travel_Rarely,Yes,1,10,7,1,0,83.33,2,High,6-10 Years,6-10 Years,Long Commute
+30,Sales,Sales Executive,2,Travel_Rarely,Yes,2,11,8,2,0,41.67,2,High,11-20 Years,6-10 Years,Short Commute
+46,Research & Development,Healthcare Representative,3,Travel_Frequently,Yes,2,10,9,9,0,41.67,2,High,6-10 Years,6-10 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,3,11,8,5,0,41.67,0,Low,11-20 Years,6-10 Years,Short Commute
+54,Research & Development,Research Director,3,Travel_Rarely,No,1,4,3,0,0,33.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+24,Sales,Sales Executive,2,Travel_Rarely,No,2,3,2,0,0,33.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+28,Sales,Sales Executive,2,Non-Travel,No,4,5,4,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+58,Sales,Sales Executive,4,Travel_Rarely,No,2,37,10,1,0,75.0,1,Medium,Above 20 Years,6-10 Years,Short Commute
+44,Research & Development,Laboratory Technician,2,Non-Travel,No,4,3,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Long Commute
+37,Human Resources,Human Resources,1,Travel_Rarely,Yes,3,3,2,0,1,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+32,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+20,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3,1,0,1,1,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Research Scientist,2,Travel_Rarely,No,3,16,13,2,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+37,Research & Development,Healthcare Representative,2,Non-Travel,No,4,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+59,Human Resources,Manager,5,Non-Travel,No,3,3,2,2,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+50,Research & Development,Research Director,5,Travel_Frequently,Yes,2,8,3,0,0,25.0,2,High,6-10 Years,3-5 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,Yes,3,6,4,0,1,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+25,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+22,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,0,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+51,Research & Development,Healthcare Representative,3,Travel_Frequently,No,2,13,12,12,0,25.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+34,Research & Development,Laboratory Technician,2,Travel_Frequently,Yes,3,9,7,0,1,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+54,Human Resources,Manager,4,Non-Travel,Yes,3,5,3,4,0,91.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+24,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,3,1,0,58.33,0,Low,3-5 Years,3-5 Years,Long Commute
+34,Research & Development,Research Scientist,2,Travel_Rarely,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+37,Sales,Sales Executive,3,Travel_Rarely,No,3,5,3,1,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Research & Development,Manager,3,Travel_Rarely,No,3,11,10,5,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+36,Sales,Sales Executive,3,Travel_Frequently,No,3,9,7,2,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+43,Sales,Manager,4,Travel_Frequently,Yes,4,25,12,4,0,83.33,1,Medium,Above 20 Years,Above 10 Years,Long Commute
+30,Research & Development,Research Scientist,1,Travel_Frequently,No,2,10,7,0,0,33.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+33,Sales,Sales Executive,2,Non-Travel,No,4,7,7,0,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+56,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,5,4,4,1,33.33,1,Medium,3-5 Years,3-5 Years,Long Commute
+51,Research & Development,Research Director,5,Travel_Rarely,No,3,20,18,15,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,Yes,2,7,7,7,1,33.33,2,High,6-10 Years,6-10 Years,Short Commute
+26,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,4,4,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+58,Research & Development,Healthcare Representative,3,Travel_Rarely,No,2,40,10,15,1,91.67,1,Medium,Above 20 Years,6-10 Years,Long Commute
+19,Sales,Sales Representative,1,Travel_Rarely,Yes,2,0,0,0,1,83.33,2,High,0-2 Years,0-2 Years,Long Commute
+22,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,1,2,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+49,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,15,11,5,0,50.0,1,Medium,11-20 Years,Above 10 Years,Long Commute
+43,Research & Development,Research Scientist,1,Travel_Frequently,No,3,3,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Long Commute
+50,Sales,Sales Executive,3,Travel_Frequently,No,3,2,2,2,0,83.33,0,Low,0-2 Years,0-2 Years,Long Commute
+31,Sales,Sales Executive,2,Travel_Rarely,Yes,3,2,2,2,1,41.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+41,Sales,Sales Executive,3,Travel_Rarely,Yes,3,9,7,0,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+26,Human Resources,Human Resources,1,Travel_Rarely,No,3,8,7,5,0,75.0,0,Low,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,3,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+51,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,4,2,0,1,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+39,Sales,Sales Executive,2,Travel_Rarely,No,4,15,11,5,0,66.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+30,Human Resources,Human Resources,2,Travel_Rarely,Yes,1,11,9,4,0,83.33,2,High,11-20 Years,6-10 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,5,4,0,1,16.67,0,Low,3-5 Years,3-5 Years,Short Commute
+45,Research & Development,Research Scientist,1,Travel_Rarely,No,2,6,5,0,0,66.67,1,Medium,6-10 Years,3-5 Years,Long Commute
+38,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,3,2,2,0,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,4,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+32,Sales,Sales Executive,2,Travel_Frequently,No,4,8,7,0,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,2,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,3,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+41,Research & Development,Manager,4,Travel_Frequently,No,2,7,6,7,0,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+41,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,0,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+19,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+40,Research & Development,Research Scientist,2,Travel_Frequently,No,3,20,7,2,0,33.33,0,Low,11-20 Years,6-10 Years,Long Commute
+35,Sales,Sales Executive,3,Travel_Rarely,No,3,10,8,0,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+53,Sales,Sales Representative,2,Travel_Rarely,Yes,1,7,7,4,0,66.67,2,High,6-10 Years,6-10 Years,Short Commute
+45,Research & Development,Laboratory Technician,2,Travel_Rarely,No,1,17,9,0,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+32,Sales,Sales Executive,3,Travel_Frequently,No,3,9,8,3,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Manufacturing Director,2,Non-Travel,No,3,10,7,0,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+51,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+58,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,1,0,0,0,33.33,2,High,0-2 Years,0-2 Years,Short Commute
+40,Sales,Sales Executive,3,Travel_Rarely,No,2,12,11,2,0,50.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+34,Sales,Sales Representative,1,Travel_Frequently,No,3,4,3,1,0,75.0,0,Low,3-5 Years,3-5 Years,Short Commute
+22,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Long Commute
+27,Research & Development,Research Scientist,1,Non-Travel,No,1,2,2,2,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,1,5,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+57,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,1,5,3,1,0,75.0,2,High,3-5 Years,3-5 Years,Long Commute
+27,Research & Development,Research Scientist,1,Non-Travel,Yes,2,1,1,0,0,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+50,Research & Development,Manager,5,Travel_Rarely,No,3,5,4,4,0,50.0,0,Low,3-5 Years,3-5 Years,Long Commute
+41,Research & Development,Research Scientist,1,Travel_Rarely,No,3,9,8,1,0,33.33,0,Low,6-10 Years,6-10 Years,Long Commute
+30,Sales,Sales Executive,3,Travel_Rarely,No,3,10,9,7,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,4,8,3,0,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+32,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,4,1,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,5,2,1,0,66.67,2,High,3-5 Years,0-2 Years,Long Commute
+19,Sales,Sales Representative,1,Travel_Frequently,No,4,0,0,0,1,16.67,0,Low,0-2 Years,0-2 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2,8,7,7,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Laboratory Technician,2,Non-Travel,No,3,12,9,6,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+45,Sales,Sales Executive,2,Travel_Rarely,Yes,4,5,4,0,0,33.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+56,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,2,2,2,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,4,3,1,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+19,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,0,1,1,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Sales,Sales Executive,3,Travel_Rarely,No,3,24,13,15,0,41.67,0,Low,Above 20 Years,Above 10 Years,Short Commute
+38,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,4,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Long Commute
+41,Sales,Sales Representative,1,Travel_Rarely,Yes,2,4,3,0,1,58.33,2,High,3-5 Years,3-5 Years,Long Commute
+50,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,3,2,0,0,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+53,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,4,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,3,8,7,1,0,75.0,0,Low,6-10 Years,6-10 Years,Long Commute
+40,Research & Development,Manager,5,Travel_Rarely,No,3,20,8,9,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+55,Research & Development,Research Director,5,Travel_Rarely,No,3,24,15,2,0,75.0,0,Low,Above 20 Years,Above 10 Years,Long Commute
+34,Research & Development,Manufacturing Director,2,Travel_Frequently,No,2,10,9,1,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+51,Research & Development,Healthcare Representative,4,Travel_Rarely,No,3,7,7,1,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+52,Research & Development,Manager,5,Travel_Rarely,No,3,33,18,11,0,41.67,0,Low,Above 20 Years,Above 10 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,2,7,7,0,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,1,0,0,1,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+43,Research & Development,Research Scientist,1,Non-Travel,No,4,5,4,2,0,100.0,0,Low,3-5 Years,3-5 Years,Short Commute
+45,Research & Development,Manager,4,Non-Travel,No,3,20,8,11,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,8,7,1,0,33.33,2,High,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,6,2,1,0,58.33,0,Low,6-10 Years,0-2 Years,Short Commute
+42,Research & Development,Manufacturing Director,2,Non-Travel,No,3,5,3,0,0,58.33,0,Low,3-5 Years,3-5 Years,Long Commute
+38,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Manufacturing Director,2,Travel_Rarely,No,1,7,7,1,0,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+27,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,2,2,2,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+49,Research & Development,Manufacturing Director,2,Non-Travel,Yes,3,7,7,1,0,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Frequently,Yes,4,5,3,2,0,83.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+40,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,4,7,2,3,0,75.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+38,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,1,0,0,1,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+29,Sales,Sales Executive,3,Travel_Rarely,No,2,10,4,1,1,75.0,1,Medium,6-10 Years,3-5 Years,Long Commute
+22,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,4,2,2,0,58.33,2,High,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,8,1,1,0,50.0,0,Low,6-10 Years,0-2 Years,Long Commute
+40,Research & Development,Healthcare Representative,2,Non-Travel,No,1,3,2,0,0,83.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+46,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,4,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+32,Sales,Sales Executive,3,Travel_Rarely,No,2,14,8,9,1,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+30,Research & Development,Manufacturing Director,3,Non-Travel,No,3,11,8,5,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Frequently,No,3,7,7,0,0,83.33,0,Low,6-10 Years,6-10 Years,Long Commute
+51,Research & Development,Research Director,3,Travel_Rarely,No,1,10,9,4,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,5,2,0,1,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+41,Sales,Manager,3,Travel_Rarely,Yes,3,1,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Frequently,No,2,6,3,0,1,41.67,1,Medium,6-10 Years,3-5 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,2,6,2,1,1,75.0,1,Medium,6-10 Years,0-2 Years,Short Commute
+45,Sales,Sales Executive,3,Non-Travel,No,3,19,7,12,0,83.33,0,Low,11-20 Years,6-10 Years,Short Commute
+54,Sales,Sales Executive,2,Travel_Rarely,No,3,6,2,0,0,66.67,0,Low,6-10 Years,0-2 Years,Short Commute
+36,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4,13,11,3,0,75.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Research Director,3,Travel_Frequently,Yes,3,10,8,0,0,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+38,Sales,Sales Executive,3,Travel_Rarely,No,2,16,10,5,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+31,Research & Development,Manufacturing Director,2,Non-Travel,No,3,5,4,1,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+59,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+37,Sales,Sales Representative,1,Travel_Frequently,No,3,9,8,5,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Sales,Sales Executive,3,Travel_Frequently,No,3,11,10,4,0,75.0,0,Low,11-20 Years,6-10 Years,Short Commute
+35,Sales,Sales Executive,3,Travel_Frequently,No,4,10,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,4,3,0,1,66.67,2,High,3-5 Years,3-5 Years,Long Commute
+52,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,2,2,2,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Manager,5,Travel_Rarely,No,3,22,17,11,0,83.33,0,Low,Above 20 Years,Above 10 Years,Short Commute
+59,Human Resources,Human Resources,1,Travel_Rarely,No,2,2,2,2,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+50,Sales,Manager,5,Travel_Rarely,No,2,7,0,0,0,83.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+33,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,5,4,0,1,75.0,2,High,3-5 Years,3-5 Years,Long Commute
+43,Sales,Manager,4,Travel_Rarely,Yes,3,17,13,1,0,83.33,1,Medium,11-20 Years,Above 10 Years,Long Commute
+33,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,9,7,1,1,16.67,0,Low,6-10 Years,6-10 Years,Short Commute
+52,Sales,Manager,5,Non-Travel,Yes,4,33,7,15,0,50.0,1,Medium,Above 20 Years,6-10 Years,Short Commute
+32,Sales,Sales Representative,1,Travel_Rarely,No,3,4,3,1,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,3,2,1,1,75.0,2,High,3-5 Years,0-2 Years,Short Commute
+39,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,3,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+32,Sales,Sales Executive,2,Non-Travel,No,3,3,2,2,0,58.33,0,Low,3-5 Years,0-2 Years,Long Commute
+41,Research & Development,Research Scientist,2,Travel_Rarely,No,2,1,0,0,0,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+40,Research & Development,Research Scientist,2,Travel_Rarely,No,3,9,8,4,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+45,Research & Development,Manager,5,Travel_Rarely,No,3,24,0,1,0,83.33,0,Low,Above 20 Years,0-2 Years,Short Commute
+31,Research & Development,Research Director,3,Travel_Frequently,No,3,2,2,2,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,2,2,2,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,11,9,5,0,41.67,0,Low,11-20 Years,6-10 Years,Short Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,No,2,3,1,0,0,25.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+45,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,3,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,1,0,0,1,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Healthcare Representative,3,Travel_Frequently,No,3,19,6,11,0,75.0,0,Low,11-20 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,6,5,1,0,58.33,0,Low,6-10 Years,3-5 Years,Long Commute
+42,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,3,2,0,0,66.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+29,Sales,Sales Executive,2,Travel_Rarely,No,3,3,2,0,0,91.67,0,Low,3-5 Years,0-2 Years,Long Commute
+25,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,4,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,9,6,7,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+40,Research & Development,Research Director,5,Travel_Rarely,No,3,21,7,3,0,58.33,0,Low,Above 20 Years,6-10 Years,Short Commute
+51,Research & Development,Research Scientist,1,Travel_Rarely,No,2,1,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+31,Research & Development,Laboratory Technician,1,Travel_Frequently,No,4,5,4,1,1,41.67,0,Low,3-5 Years,3-5 Years,Long Commute
+32,Research & Development,Laboratory Technician,1,Travel_Frequently,No,1,5,1,0,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+38,Sales,Sales Executive,2,Non-Travel,No,3,8,7,7,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+32,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,6,2,0,0,58.33,0,Low,6-10 Years,0-2 Years,Short Commute
+46,Sales,Manager,4,Travel_Rarely,Yes,2,7,7,7,0,33.33,2,High,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1,0,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Rarely,No,3,0,0,0,0,25.0,0,Low,0-2 Years,0-2 Years,Short Commute
+31,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,9,0,7,0,50.0,0,Low,6-10 Years,0-2 Years,Long Commute
+25,Research & Development,Healthcare Representative,2,Non-Travel,No,3,6,3,1,0,58.33,0,Low,6-10 Years,3-5 Years,Short Commute
+45,Research & Development,Healthcare Representative,4,Travel_Rarely,Yes,3,20,7,4,0,66.67,1,Medium,11-20 Years,6-10 Years,Long Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,15,13,10,0,83.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+55,Research & Development,Manager,5,Travel_Rarely,Yes,3,36,10,4,0,58.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+47,Research & Development,Manager,3,Non-Travel,Yes,2,10,7,9,1,50.0,2,High,6-10 Years,6-10 Years,Long Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,2,0,0,91.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+37,Sales,Sales Executive,2,Travel_Rarely,No,4,5,4,0,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+21,Research & Development,Research Scientist,1,Travel_Rarely,No,4,3,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Research Director,3,Non-Travel,Yes,3,5,2,0,0,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+35,Research & Development,Manager,3,Travel_Rarely,No,2,7,7,6,0,50.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+38,Sales,Sales Executive,2,Travel_Rarely,Yes,3,8,0,7,0,41.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+26,Research & Development,Manufacturing Director,2,Travel_Frequently,No,1,6,5,1,0,41.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+50,Research & Development,Research Director,5,Travel_Rarely,No,2,10,4,1,0,25.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+53,Research & Development,Research Director,4,Travel_Rarely,Yes,2,5,3,1,0,75.0,2,High,3-5 Years,3-5 Years,Short Commute
+42,Sales,Sales Executive,2,Travel_Rarely,No,3,20,16,11,0,58.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Frequently,No,2,10,7,0,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+55,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,3,10,7,0,0,75.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+26,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,3,5,3,3,0,33.33,1,Medium,3-5 Years,3-5 Years,Long Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,No,3,17,12,5,0,75.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+44,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,1,1,0,0,1,83.33,2,High,0-2 Years,0-2 Years,Long Commute
+38,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,2,2,1,0,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,3,2,0,1,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,3,0,0,91.67,0,Low,3-5 Years,3-5 Years,Short Commute
+49,Research & Development,Research Director,5,Travel_Frequently,Yes,3,3,2,1,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Research Scientist,2,Travel_Rarely,No,3,8,0,7,0,66.67,0,Low,6-10 Years,0-2 Years,Short Commute
+31,Sales,Sales Representative,1,Travel_Frequently,No,2,2,2,2,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+26,Sales,Sales Executive,2,Travel_Rarely,Yes,3,8,7,7,1,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+37,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2,4,2,1,0,66.67,2,High,3-5 Years,0-2 Years,Short Commute
+42,Sales,Sales Executive,4,Travel_Frequently,No,4,20,4,4,0,66.67,0,Low,11-20 Years,3-5 Years,Long Commute
+18,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,0,0,0,1,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Sales,Sales Executive,3,Travel_Rarely,No,2,11,9,6,0,58.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+36,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,1,0,0,0,91.67,0,Low,0-2 Years,0-2 Years,Long Commute
+51,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,4,1,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+41,Sales,Manager,4,Travel_Rarely,No,3,22,10,0,0,58.33,0,Low,Above 20 Years,6-10 Years,Short Commute
+18,Sales,Sales Representative,1,Travel_Rarely,No,3,0,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+28,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,8,3,0,0,50.0,0,Low,6-10 Years,3-5 Years,Long Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,2,8,7,7,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+39,Research & Development,Healthcare Representative,3,Travel_Rarely,No,2,18,10,3,0,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+36,Research & Development,Laboratory Technician,2,Non-Travel,No,3,9,8,0,0,50.0,0,Low,6-10 Years,6-10 Years,Long Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,2,13,8,4,0,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+38,Research & Development,Research Director,3,Travel_Rarely,No,3,10,8,0,0,33.33,0,Low,6-10 Years,6-10 Years,Long Commute
+58,Research & Development,Healthcare Representative,2,Non-Travel,Yes,3,5,3,1,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,5,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+31,Human Resources,Human Resources,2,Travel_Rarely,No,3,2,2,1,0,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+45,Research & Development,Laboratory Technician,3,Travel_Frequently,No,3,24,9,9,0,16.67,0,Low,Above 20 Years,6-10 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,Yes,1,2,2,2,0,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Manager,3,Travel_Frequently,No,3,10,6,8,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+39,Research & Development,Manager,4,Travel_Rarely,Yes,3,21,9,11,0,58.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+43,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,8,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+49,Research & Development,Healthcare Representative,4,Travel_Rarely,Yes,3,7,1,0,0,66.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+52,Research & Development,Research Scientist,2,Travel_Rarely,No,2,8,2,7,1,33.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,4,3,1,0,50.0,2,High,3-5 Years,3-5 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,Yes,3,13,12,11,0,58.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,4,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,3,7,7,1,0,91.67,0,Low,6-10 Years,6-10 Years,Short Commute
+32,Research & Development,Research Scientist,2,Travel_Rarely,No,2,7,7,0,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,3,2,2,1,50.0,2,High,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Research Scientist,2,Travel_Rarely,No,3,10,8,1,0,91.67,0,Low,6-10 Years,6-10 Years,Long Commute
+31,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,10,9,8,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+39,Research & Development,Manager,5,Travel_Frequently,No,3,21,9,13,0,50.0,0,Low,Above 20 Years,6-10 Years,Short Commute
+39,Sales,Sales Executive,2,Travel_Rarely,Yes,2,1,0,0,1,58.33,2,High,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Frequently,No,2,7,7,0,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+47,Research & Development,Research Director,5,Travel_Rarely,No,3,3,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+43,Research & Development,Laboratory Technician,2,Travel_Frequently,No,4,9,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Sales,Sales Executive,2,Non-Travel,Yes,3,5,4,1,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+54,Research & Development,Research Scientist,2,Travel_Frequently,No,2,4,3,0,0,83.33,1,Medium,3-5 Years,3-5 Years,Long Commute
+43,Research & Development,Healthcare Representative,3,Travel_Rarely,No,2,1,0,0,0,33.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+45,Research & Development,Research Scientist,2,Travel_Rarely,No,3,10,9,9,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+40,Sales,Sales Executive,2,Travel_Rarely,Yes,2,4,3,0,0,50.0,2,High,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,7,7,0,1,33.33,2,High,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,3,2,2,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,3,10,9,1,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Rarely,No,3,8,7,0,0,33.33,0,Low,6-10 Years,6-10 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,6,2,0,0,83.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+38,Research & Development,Research Director,3,Travel_Rarely,Yes,3,11,10,2,0,58.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+31,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,2,11,9,4,0,75.0,2,High,11-20 Years,6-10 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Rarely,Yes,3,7,7,1,0,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,16,6,0,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+23,Research & Development,Research Scientist,1,Travel_Rarely,No,2,4,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+41,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,5,4,1,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+47,Sales,Sales Representative,2,Travel_Frequently,No,3,0,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Research Director,4,Travel_Rarely,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+29,Sales,Sales Executive,2,Non-Travel,No,2,4,3,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+42,Human Resources,Human Resources,1,Travel_Rarely,Yes,3,3,2,1,0,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,8,0,0,0,58.33,0,Low,6-10 Years,0-2 Years,Short Commute
+48,Sales,Manager,3,Travel_Rarely,No,1,0,0,0,0,41.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+37,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,7,7,6,0,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+30,Sales,Sales Executive,2,Non-Travel,Yes,4,2,2,2,0,66.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+26,Sales,Sales Executive,2,Travel_Rarely,No,3,8,7,7,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+42,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+21,Sales,Sales Representative,1,Travel_Frequently,Yes,3,3,2,1,1,33.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,2,Non-Travel,No,3,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,3,Travel_Frequently,No,3,13,9,1,0,33.33,0,Low,11-20 Years,6-10 Years,Short Commute
+57,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,3,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+40,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,7,7,1,0,83.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+21,Sales,Sales Representative,1,Non-Travel,No,2,3,2,2,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+33,Sales,Sales Representative,1,Travel_Rarely,Yes,3,1,0,0,1,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+37,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+46,Research & Development,Manufacturing Director,2,Non-Travel,No,4,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+41,Sales,Sales Executive,2,Travel_Frequently,No,3,8,7,7,1,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+50,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,4,3,1,0,83.33,0,Low,3-5 Years,3-5 Years,Short Commute
+40,Sales,Sales Executive,2,Travel_Rarely,Yes,3,6,4,1,1,41.67,1,Medium,6-10 Years,3-5 Years,Long Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,2,2,2,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+21,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,1,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,1,0,91.67,0,Low,3-5 Years,0-2 Years,Long Commute
+35,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,1,1,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Rarely,No,3,7,5,0,0,75.0,0,Low,6-10 Years,3-5 Years,Short Commute
+49,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,5,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+51,Sales,Sales Executive,2,Travel_Rarely,No,2,7,7,0,0,75.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Sales,Sales Executive,2,Non-Travel,Yes,2,5,2,0,1,58.33,2,High,3-5 Years,0-2 Years,Long Commute
+55,Research & Development,Manager,4,Travel_Rarely,Yes,3,5,4,1,0,75.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+24,Sales,Sales Executive,2,Travel_Rarely,Yes,4,5,2,0,0,83.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+30,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+26,Research & Development,Research Scientist,1,Travel_Frequently,No,3,6,4,0,1,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+22,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,1,1,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+36,Sales,Sales Executive,3,Travel_Rarely,No,3,10,9,9,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,1,0,0,1,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+37,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,18,7,12,0,58.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+40,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+42,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,2,1,0,33.33,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,2,1,0,0,0,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+43,Research & Development,Research Director,4,Travel_Rarely,No,3,25,10,3,0,33.33,0,Low,Above 20 Years,6-10 Years,Long Commute
+40,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+54,Research & Development,Research Director,5,Travel_Rarely,No,2,4,2,1,0,33.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+34,Sales,Sales Executive,2,Non-Travel,No,3,3,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Manufacturing Director,2,Travel_Rarely,No,1,13,10,3,0,33.33,1,Medium,11-20 Years,6-10 Years,Short Commute
+43,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,3,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+43,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,5,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,4,1,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+37,Research & Development,Research Scientist,2,Non-Travel,Yes,3,13,11,10,0,41.67,1,Medium,11-20 Years,Above 10 Years,Long Commute
+31,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,2,3,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+39,Research & Development,Manager,5,Travel_Frequently,Yes,3,21,8,1,0,58.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+56,Sales,Sales Executive,4,Travel_Frequently,No,2,7,7,7,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,4,0,50.0,0,Low,3-5 Years,3-5 Years,Long Commute
+41,Sales,Sales Executive,3,Travel_Rarely,No,3,10,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,10,0,1,0,58.33,0,Low,6-10 Years,0-2 Years,Long Commute
+25,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,0,1,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+52,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,3,5,4,0,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+45,Research & Development,Research Scientist,1,Travel_Rarely,No,2,2,2,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+52,Research & Development,Manager,4,Travel_Rarely,No,1,5,2,1,0,91.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Research Scientist,2,Travel_Frequently,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Long Commute
+30,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,5,4,0,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+60,Research & Development,Manager,5,Travel_Rarely,No,1,29,8,11,0,41.67,1,Medium,Above 20 Years,6-10 Years,Short Commute
+46,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,10,7,0,0,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+42,Research & Development,Healthcare Representative,2,Travel_Frequently,No,4,6,5,0,0,83.33,0,Low,6-10 Years,3-5 Years,Long Commute
+24,Sales,Sales Representative,1,Travel_Rarely,Yes,3,5,3,1,1,33.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Representative,1,Travel_Frequently,No,2,2,2,1,1,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3,1,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+40,Sales,Manager,5,Travel_Rarely,No,3,20,15,1,0,75.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+26,Research & Development,Research Scientist,1,Travel_Rarely,No,1,3,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+30,Research & Development,Laboratory Technician,1,Non-Travel,No,1,5,3,1,0,75.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Research Director,3,Travel_Rarely,No,3,10,2,0,0,50.0,0,Low,6-10 Years,0-2 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,4,2,2,1,1,41.67,0,Low,0-2 Years,0-2 Years,Long Commute
+19,Human Resources,Human Resources,1,Travel_Rarely,No,4,1,0,0,1,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,3,Non-Travel,No,3,9,8,7,0,50.0,0,Low,6-10 Years,6-10 Years,Long Commute
+57,Sales,Manager,4,Travel_Rarely,No,2,1,0,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+50,Research & Development,Manager,4,Travel_Rarely,No,3,27,10,15,0,41.67,0,Low,Above 20 Years,6-10 Years,Long Commute
+30,Research & Development,Laboratory Technician,1,Non-Travel,No,2,11,7,6,0,75.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+60,Sales,Sales Executive,3,Travel_Frequently,No,4,18,13,13,0,50.0,0,Low,11-20 Years,Above 10 Years,Long Commute
+47,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,5,0,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+46,Research & Development,Research Director,4,Travel_Rarely,No,1,3,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,4,4,0,58.33,0,Low,3-5 Years,3-5 Years,Long Commute
+54,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,3,7,3,5,0,66.67,0,Low,6-10 Years,3-5 Years,Short Commute
+46,Sales,Sales Executive,3,Travel_Rarely,Yes,3,3,2,1,0,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Manufacturing Director,3,Travel_Rarely,No,4,13,8,0,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+33,Research & Development,Manager,3,Travel_Rarely,Yes,4,7,6,7,1,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+33,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,3,1,1,25.0,0,Low,3-5 Years,3-5 Years,Short Commute
+30,Sales,Sales Representative,1,Travel_Rarely,No,3,3,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+35,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,3,8,7,0,0,75.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+31,Research & Development,Healthcare Representative,3,Travel_Frequently,No,3,1,0,0,1,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+34,Human Resources,Human Resources,3,Travel_Frequently,Yes,3,3,2,0,1,41.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+42,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,3,Non-Travel,No,2,10,3,9,0,75.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+22,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,2,2,1,1,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+48,Sales,Sales Executive,2,Travel_Rarely,No,3,9,7,6,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+55,Sales,Manager,4,Travel_Rarely,No,3,10,9,7,0,50.0,0,Low,6-10 Years,6-10 Years,Long Commute
+41,Sales,Sales Executive,2,Non-Travel,No,3,14,3,1,0,91.67,0,Low,11-20 Years,3-5 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Rarely,No,3,11,9,6,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+40,Research & Development,Manufacturing Director,4,Travel_Rarely,No,3,20,6,5,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+39,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,8,3,0,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,Yes,4,6,5,0,0,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+42,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,2,10,9,5,0,66.67,2,High,6-10 Years,6-10 Years,Long Commute
+45,Sales,Sales Executive,2,Travel_Rarely,No,4,8,7,3,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+26,Human Resources,Human Resources,1,Travel_Frequently,Yes,2,7,7,1,1,50.0,2,High,6-10 Years,6-10 Years,Long Commute
+29,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4,3,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Long Commute
+33,Research & Development,Research Director,4,Travel_Rarely,No,3,6,1,0,0,58.33,0,Low,6-10 Years,0-2 Years,Short Commute
+31,Sales,Manager,3,Travel_Rarely,No,2,5,4,0,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+18,Sales,Sales Representative,1,Travel_Frequently,Yes,3,0,0,0,1,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+40,Sales,Sales Executive,3,Non-Travel,No,3,1,0,0,0,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+41,Research & Development,Healthcare Representative,2,Non-Travel,Yes,3,8,7,0,0,25.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+26,Sales,Sales Executive,2,Travel_Rarely,No,3,0,0,0,0,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+35,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,0,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,10,7,5,0,100.0,0,Low,6-10 Years,6-10 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,1,0,0,1,50.0,2,High,0-2 Years,0-2 Years,Long Commute
+37,Research & Development,Manufacturing Director,3,Travel_Rarely,No,4,6,5,1,0,75.0,0,Low,6-10 Years,3-5 Years,Short Commute
+46,Research & Development,Healthcare Representative,3,Travel_Frequently,No,2,2,2,1,0,58.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+41,Sales,Manager,4,Travel_Rarely,No,3,18,16,11,0,33.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+37,Sales,Sales Executive,3,Non-Travel,No,3,9,5,7,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+52,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,10,9,6,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+32,Sales,Sales Executive,2,Non-Travel,No,3,4,2,1,1,91.67,0,Low,3-5 Years,0-2 Years,Long Commute
+24,Sales,Sales Representative,1,Travel_Frequently,No,3,2,2,2,0,83.33,0,Low,0-2 Years,0-2 Years,Long Commute
+38,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,6,5,4,0,41.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+49,Research & Development,Research Director,5,Travel_Rarely,Yes,3,31,9,0,0,66.67,1,Medium,Above 20 Years,6-10 Years,Long Commute
+24,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,6,5,1,0,66.67,1,Medium,6-10 Years,3-5 Years,Long Commute
+26,Sales,Sales Executive,2,Travel_Rarely,No,4,5,3,1,0,50.0,0,Low,3-5 Years,3-5 Years,Long Commute
+24,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+50,Human Resources,Manager,5,Travel_Frequently,No,3,32,5,10,0,41.67,0,Low,Above 20 Years,3-5 Years,Short Commute
+25,Sales,Sales Representative,1,Travel_Rarely,No,3,7,4,0,0,58.33,0,Low,6-10 Years,3-5 Years,Long Commute
+24,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3,6,3,1,1,58.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+30,Sales,Sales Representative,1,Travel_Frequently,No,4,1,0,0,1,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,6,5,1,0,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,1,3,1,1,1,41.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+35,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,3,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Long Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,4,7,7,5,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,3,0,0,41.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+37,Sales,Sales Executive,2,Travel_Rarely,Yes,2,3,0,1,0,75.0,2,High,3-5 Years,0-2 Years,Short Commute
+20,Research & Development,Research Scientist,1,Travel_Rarely,No,4,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,10,2,2,0,66.67,0,Low,6-10 Years,0-2 Years,Short Commute
+43,Research & Development,Research Director,4,Travel_Rarely,Yes,2,1,0,0,0,58.33,2,High,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Research Scientist,1,Travel_Rarely,No,2,0,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+43,Research & Development,Laboratory Technician,2,Travel_Frequently,Yes,3,8,7,4,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+48,Research & Development,Manager,4,Travel_Rarely,No,1,3,2,0,0,33.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+44,Human Resources,Human Resources,2,Travel_Rarely,No,4,2,2,0,0,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Sales,Sales Representative,1,Travel_Rarely,Yes,3,8,2,0,0,75.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+27,Sales,Sales Representative,1,Travel_Rarely,No,3,4,3,0,1,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+21,Sales,Sales Representative,1,Travel_Rarely,No,3,3,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+44,Research & Development,Manager,5,Travel_Rarely,Yes,4,2,2,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+22,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,No,3,5,0,1,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+32,Research & Development,Research Scientist,2,Travel_Rarely,Yes,2,6,4,0,0,66.67,2,High,6-10 Years,3-5 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Frequently,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+53,Sales,Sales Executive,2,Travel_Rarely,No,4,14,7,8,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,2,10,9,8,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+45,Sales,Sales Executive,2,Travel_Frequently,No,3,1,1,0,1,41.67,0,Low,0-2 Years,0-2 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,3,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,10,7,7,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Rarely,No,2,6,0,1,0,41.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+35,Research & Development,Research Scientist,2,Travel_Rarely,No,3,17,11,11,0,41.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+33,Research & Development,Healthcare Representative,2,Travel_Frequently,No,1,13,11,4,0,75.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+54,Human Resources,Human Resources,3,Travel_Rarely,No,4,9,7,7,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,3,2,0,0,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+20,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,1,0,1,1,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,10,8,9,1,16.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Non-Travel,No,3,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+23,Research & Development,Research Scientist,1,Travel_Rarely,No,4,3,2,0,0,25.0,0,Low,3-5 Years,0-2 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,No,3,3,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,3,7,7,0,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Frequently,No,3,10,7,2,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+48,Sales,Sales Executive,2,Travel_Rarely,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Frequently,Yes,3,6,5,0,0,83.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+50,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,20,8,3,0,83.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+34,Research & Development,Healthcare Representative,3,Travel_Rarely,No,4,8,7,7,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+24,Sales,Sales Executive,2,Travel_Rarely,No,3,2,2,2,1,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,20,7,11,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,2,10,7,0,0,91.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+50,Sales,Sales Executive,2,Travel_Frequently,Yes,3,4,3,1,1,41.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+38,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,9,7,1,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,9,7,0,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+32,Research & Development,Research Director,3,Travel_Rarely,No,3,7,7,7,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+47,Sales,Sales Executive,2,Travel_Rarely,No,3,7,7,1,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+40,Sales,Sales Executive,3,Travel_Frequently,Yes,3,18,13,1,0,50.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+53,Research & Development,Research Director,4,Travel_Rarely,No,3,5,1,1,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+41,Human Resources,Manager,5,Travel_Rarely,No,2,21,6,12,0,50.0,1,Medium,Above 20 Years,6-10 Years,Short Commute
+60,Sales,Sales Executive,2,Travel_Rarely,No,3,2,2,2,0,41.67,0,Low,0-2 Years,0-2 Years,Long Commute
+27,Research & Development,Manufacturing Director,3,Travel_Frequently,No,2,9,7,1,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+41,Human Resources,Manager,5,Travel_Rarely,No,3,22,7,2,0,58.33,0,Low,Above 20 Years,6-10 Years,Short Commute
+50,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,7,7,3,1,33.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+36,Research & Development,Research Director,3,Non-Travel,No,3,8,7,0,0,25.0,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,4,1,0,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+44,Research & Development,Laboratory Technician,1,Non-Travel,No,3,5,2,1,0,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+47,Sales,Sales Executive,4,Travel_Frequently,Yes,2,22,2,11,0,83.33,2,High,Above 20 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,2,8,7,7,0,83.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+29,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,2,2,2,1,83.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+43,Sales,Sales Executive,2,Travel_Frequently,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+34,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,5,1,4,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+23,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,4,3,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+39,Human Resources,Human Resources,2,Travel_Rarely,No,1,8,3,3,0,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+56,Research & Development,Healthcare Representative,4,Travel_Rarely,No,2,10,7,1,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+40,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,4,2,2,0,83.33,2,High,3-5 Years,0-2 Years,Short Commute
+27,Research & Development,Healthcare Representative,2,Travel_Rarely,No,1,7,6,0,0,33.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+29,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+53,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,2,2,2,0,91.67,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Research & Development,Healthcare Representative,2,Non-Travel,No,4,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+32,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,10,8,4,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+38,Research & Development,Research Scientist,1,Travel_Rarely,Yes,1,1,0,0,0,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,0,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+52,Sales,Manager,4,Travel_Rarely,No,4,34,6,1,0,25.0,0,Low,Above 20 Years,6-10 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,10,9,7,1,83.33,2,High,6-10 Years,6-10 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,No,2,6,5,1,0,66.67,1,Medium,6-10 Years,3-5 Years,Long Commute
+45,Sales,Sales Representative,2,Travel_Rarely,No,3,8,7,3,0,25.0,0,Low,6-10 Years,6-10 Years,Short Commute
+23,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+47,Sales,Sales Executive,2,Travel_Frequently,Yes,3,5,4,1,1,75.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,6,5,1,0,83.33,0,Low,6-10 Years,3-5 Years,Short Commute
+55,Research & Development,Manager,5,Travel_Rarely,Yes,3,5,2,1,1,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,3,Non-Travel,No,3,10,7,0,0,16.67,0,Low,6-10 Years,6-10 Years,Short Commute
+52,Research & Development,Research Scientist,1,Non-Travel,No,3,4,3,1,0,66.67,0,Low,3-5 Years,3-5 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,2,2,2,0,25.0,0,Low,0-2 Years,0-2 Years,Short Commute
+29,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,8,7,1,0,41.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+26,Sales,Sales Executive,2,Travel_Rarely,No,2,4,3,1,1,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+54,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,5,3,1,0,50.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+27,Sales,Sales Executive,2,Travel_Frequently,No,3,4,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,5,3,4,0,50.0,2,High,3-5 Years,3-5 Years,Short Commute
+38,Research & Development,Manufacturing Director,2,Travel_Frequently,Yes,3,15,7,4,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,3,6,5,1,0,41.67,0,Low,6-10 Years,3-5 Years,Short Commute
+35,Sales,Sales Representative,1,Travel_Rarely,No,2,3,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+40,Research & Development,Healthcare Representative,2,Travel_Frequently,No,3,8,7,3,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,3,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Manager,5,Travel_Frequently,No,2,24,7,14,0,58.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+23,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,0,0,0,1,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+24,Research & Development,Laboratory Technician,1,Non-Travel,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+52,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,5,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+50,Research & Development,Research Director,4,Travel_Rarely,No,3,4,3,0,0,75.0,0,Low,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,1,0,0,1,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Director,3,Travel_Rarely,No,4,13,9,3,0,75.0,0,Low,11-20 Years,6-10 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,No,3,3,2,0,1,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+47,Research & Development,Manager,4,Travel_Rarely,Yes,2,26,14,3,0,75.0,2,High,Above 20 Years,Above 10 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,9,7,0,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,10,7,0,0,75.0,0,Low,6-10 Years,6-10 Years,Long Commute
+58,Research & Development,Research Director,5,Travel_Rarely,Yes,3,31,15,13,1,75.0,1,Medium,Above 20 Years,Above 10 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,4,3,0,0,83.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,2,2,2,2,1,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+36,Human Resources,Human Resources,1,Travel_Rarely,No,3,5,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Long Commute
+32,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,14,13,6,0,58.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+40,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+30,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,2,0,0,0,0,58.33,2,High,0-2 Years,0-2 Years,Short Commute
+45,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,9,8,7,0,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+38,Research & Development,Healthcare Representative,2,Travel_Frequently,No,2,4,3,1,0,25.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Frequently,No,3,5,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+49,Sales,Sales Executive,3,Travel_Rarely,No,4,9,8,7,1,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+55,Sales,Sales Executive,2,Travel_Rarely,No,2,9,7,7,1,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+43,Research & Development,Research Director,4,Travel_Rarely,No,3,4,1,1,0,41.67,0,Low,3-5 Years,0-2 Years,Long Commute
+27,Research & Development,Research Director,3,Travel_Rarely,Yes,3,9,8,0,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Manufacturing Director,3,Travel_Rarely,No,4,8,5,1,0,58.33,0,Low,6-10 Years,3-5 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Rarely,Yes,3,8,7,7,0,33.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+34,Human Resources,Human Resources,1,Travel_Rarely,No,1,3,2,0,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+26,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,8,7,1,1,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Research Scientist,1,Non-Travel,No,2,0,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+51,Sales,Manager,4,Travel_Rarely,No,2,20,6,4,0,50.0,1,Medium,11-20 Years,6-10 Years,Long Commute
+44,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,5,2,2,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+25,Research & Development,Research Scientist,1,Travel_Rarely,No,2,4,3,0,0,41.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,No,3,9,8,0,0,25.0,0,Low,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Rarely,No,2,6,5,1,0,50.0,1,Medium,6-10 Years,3-5 Years,Long Commute
+36,Sales,Sales Executive,2,Travel_Rarely,Yes,2,18,14,4,0,75.0,2,High,11-20 Years,Above 10 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,2,5,2,0,0,66.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+30,Research & Development,Research Scientist,1,Travel_Frequently,No,2,5,4,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+53,Sales,Sales Executive,3,Travel_Rarely,Yes,3,5,2,0,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+45,Sales,Sales Executive,3,Travel_Rarely,Yes,3,5,4,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+32,Research & Development,Research Scientist,2,Travel_Rarely,No,2,5,3,1,0,75.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+52,Research & Development,Manufacturing Director,4,Travel_Frequently,No,3,9,8,0,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+37,Sales,Sales Executive,2,Travel_Rarely,No,3,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+28,Human Resources,Human Resources,1,Travel_Rarely,No,3,5,1,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+22,Research & Development,Manufacturing Director,2,Travel_Rarely,No,1,2,2,2,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+44,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,3,2,0,0,66.67,2,High,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,2,1,2,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+36,Human Resources,Human Resources,1,Travel_Rarely,No,3,5,4,0,0,25.0,0,Low,3-5 Years,3-5 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,3,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+35,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,3,17,14,5,0,58.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2,10,2,7,1,50.0,2,High,6-10 Years,0-2 Years,Long Commute
+32,Research & Development,Laboratory Technician,1,Non-Travel,No,3,3,0,0,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,No,4,5,2,0,0,25.0,0,Low,3-5 Years,0-2 Years,Short Commute
+49,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,0,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+24,Research & Development,Laboratory Technician,1,Non-Travel,No,2,5,2,3,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Frequently,No,3,10,8,5,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,1,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,2,5,3,1,0,75.0,2,High,3-5 Years,3-5 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,6,4,0,0,75.0,1,Medium,6-10 Years,3-5 Years,Long Commute
+29,Sales,Sales Representative,1,Travel_Rarely,Yes,3,3,2,0,1,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+53,Sales,Sales Executive,4,Travel_Rarely,No,3,2,0,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,13,10,4,0,41.67,0,Low,11-20 Years,6-10 Years,Long Commute
+37,Sales,Sales Representative,1,Travel_Frequently,No,3,5,4,0,0,66.67,0,Low,3-5 Years,3-5 Years,Long Commute
+53,Research & Development,Research Director,4,Travel_Rarely,No,3,12,9,3,0,83.33,0,Low,11-20 Years,6-10 Years,Long Commute
+43,Research & Development,Healthcare Representative,2,Travel_Frequently,No,2,5,2,2,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+47,Sales,Sales Executive,2,Travel_Rarely,Yes,3,7,6,7,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+37,Sales,Sales Executive,3,Non-Travel,Yes,3,10,0,0,0,50.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+50,Research & Development,Manager,4,Non-Travel,No,3,31,6,14,0,41.67,0,Low,Above 20 Years,6-10 Years,Short Commute
+39,Human Resources,Human Resources,2,Travel_Rarely,No,3,5,4,0,0,75.0,0,Low,3-5 Years,3-5 Years,Short Commute
+33,Human Resources,Human Resources,1,Travel_Rarely,Yes,4,4,3,0,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,1,0,0,1,58.33,2,High,0-2 Years,0-2 Years,Long Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,3,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+44,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,8,7,7,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Rarely,No,3,4,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+58,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2,1,0,0,1,83.33,2,High,0-2 Years,0-2 Years,Short Commute
+43,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+20,Sales,Sales Representative,1,Travel_Rarely,No,2,2,2,0,1,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+21,Research & Development,Research Scientist,1,Travel_Rarely,No,2,1,0,0,1,66.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+36,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,2,16,8,4,0,58.33,2,High,11-20 Years,6-10 Years,Long Commute
+47,Sales,Sales Representative,1,Travel_Rarely,Yes,2,3,2,1,0,58.33,2,High,3-5 Years,0-2 Years,Short Commute
+22,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,4,3,2,0,1,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+41,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,7,7,1,1,50.0,2,High,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,2,2,2,1,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,1,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,1,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Long Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,3,2,0,0,33.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+58,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,3,6,0,0,0,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+31,Sales,Sales Representative,1,Travel_Rarely,No,4,7,7,5,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,1,10,6,0,0,91.67,2,High,6-10 Years,6-10 Years,Long Commute
+49,Research & Development,Laboratory Technician,3,Travel_Rarely,No,2,26,9,1,0,41.67,1,Medium,Above 20 Years,6-10 Years,Short Commute
+48,Research & Development,Research Scientist,1,Travel_Rarely,No,2,0,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+31,Sales,Sales Executive,2,Non-Travel,No,2,9,8,0,0,83.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Research Scientist,1,Travel_Rarely,No,3,6,2,0,0,66.67,0,Low,6-10 Years,0-2 Years,Short Commute
+38,Research & Development,Research Director,3,Travel_Rarely,No,3,15,12,5,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Non-Travel,No,3,3,0,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+25,Sales,Sales Representative,1,Travel_Rarely,Yes,3,1,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+40,Sales,Sales Executive,3,Travel_Rarely,No,2,1,0,0,0,25.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+26,Sales,Sales Executive,2,Travel_Frequently,No,3,7,7,0,0,33.33,0,Low,6-10 Years,6-10 Years,Short Commute
+41,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,18,13,2,0,58.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,11,8,3,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+19,Sales,Sales Representative,1,Travel_Rarely,Yes,4,1,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+20,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,1,25.0,0,Low,0-2 Years,0-2 Years,Short Commute
+31,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,1,9,7,8,0,83.33,2,High,6-10 Years,6-10 Years,Long Commute
+40,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,1,1,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+32,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4,8,7,6,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+36,Sales,Sales Executive,3,Travel_Rarely,Yes,3,16,7,3,1,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+33,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,5,0,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Sales,Sales Executive,3,Travel_Rarely,No,1,14,1,11,1,41.67,1,Medium,11-20 Years,0-2 Years,Short Commute
+45,Research & Development,Laboratory Technician,2,Non-Travel,No,2,9,7,0,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+29,Sales,Sales Representative,1,Travel_Frequently,No,3,3,1,0,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+35,Sales,Sales Executive,2,Travel_Rarely,No,3,5,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Long Commute
+52,Research & Development,Manager,4,Travel_Rarely,No,2,9,8,7,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+58,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,1,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+53,Sales,Manager,4,Travel_Rarely,No,4,17,13,15,0,66.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+30,Sales,Sales Executive,3,Travel_Rarely,No,4,8,4,7,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+38,Sales,Sales Executive,2,Non-Travel,Yes,3,5,3,1,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+35,Sales,Sales Executive,3,Travel_Rarely,No,3,10,9,0,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+39,Sales,Sales Executive,3,Travel_Rarely,No,3,8,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+40,Sales,Sales Executive,4,Non-Travel,Yes,2,1,0,0,1,66.67,2,High,0-2 Years,0-2 Years,Long Commute
+47,Research & Development,Manufacturing Director,2,Travel_Frequently,Yes,4,19,10,2,0,75.0,1,Medium,11-20 Years,6-10 Years,Long Commute
+36,Sales,Sales Executive,2,Non-Travel,No,3,7,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+31,Research & Development,Research Scientist,1,Non-Travel,Yes,3,3,2,1,1,25.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+33,Sales,Manager,4,Non-Travel,No,3,10,8,6,0,83.33,0,Low,6-10 Years,6-10 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,0,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Long Commute
+45,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,3,0,0,91.67,0,Low,3-5 Years,3-5 Years,Short Commute
+50,Research & Development,Research Director,4,Travel_Rarely,No,2,5,4,1,0,83.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+33,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,3,6,5,1,0,50.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+41,Research & Development,Research Director,5,Travel_Frequently,No,4,18,16,0,0,41.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+45,Research & Development,Laboratory Technician,2,Non-Travel,Yes,3,9,8,0,0,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+47,Sales,Sales Executive,2,Travel_Rarely,Yes,3,9,0,0,0,83.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,5,2,0,1,41.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+50,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,3,12,11,1,0,83.33,1,Medium,11-20 Years,Above 10 Years,Long Commute
+38,Research & Development,Research Scientist,1,Travel_Frequently,No,2,2,1,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,8,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+24,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,4,2,3,0,58.33,0,Low,3-5 Years,0-2 Years,Long Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,4,2,0,1,58.33,2,High,3-5 Years,0-2 Years,Long Commute
+31,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,4,3,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+18,Research & Development,Research Scientist,1,Non-Travel,No,3,0,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+54,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,10,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,2,16,10,10,0,66.67,2,High,11-20 Years,6-10 Years,Long Commute
+30,Research & Development,Research Director,3,Travel_Rarely,Yes,2,8,7,1,0,50.0,2,High,6-10 Years,6-10 Years,Short Commute
+20,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,1,0,0,1,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+30,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,3,2,1,1,33.33,0,Low,3-5 Years,0-2 Years,Short Commute
+26,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,8,7,1,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+22,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,4,3,1,0,8.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+48,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+48,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,15,11,4,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+41,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Manufacturing Director,4,Travel_Rarely,No,3,21,6,11,0,75.0,0,Low,Above 20 Years,6-10 Years,Short Commute
+27,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,3,2,2,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,3,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+42,Sales,Manager,5,Travel_Rarely,No,4,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+50,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+59,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,3,5,3,4,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+37,Research & Development,Healthcare Representative,2,Travel_Rarely,No,1,1,0,0,1,8.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+55,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,3,8,7,6,0,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+41,Research & Development,Research Director,5,Non-Travel,No,3,21,16,5,0,33.33,0,Low,Above 20 Years,Above 10 Years,Short Commute
+38,Sales,Sales Executive,2,Travel_Rarely,Yes,3,1,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+26,Sales,Sales Executive,2,Non-Travel,No,3,2,2,2,1,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+52,Sales,Manager,5,Travel_Rarely,No,3,32,14,6,1,50.0,0,Low,Above 20 Years,Above 10 Years,Short Commute
+44,Sales,Sales Executive,4,Travel_Rarely,Yes,3,12,11,11,0,91.67,1,Medium,11-20 Years,Above 10 Years,Long Commute
+50,Sales,Sales Executive,2,Non-Travel,No,3,18,7,0,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,17,13,15,1,58.33,0,Low,11-20 Years,Above 10 Years,Long Commute
+39,Research & Development,Manufacturing Director,3,Travel_Frequently,Yes,3,21,6,2,0,58.33,1,Medium,Above 20 Years,6-10 Years,Long Commute
+33,Sales,Sales Representative,1,Non-Travel,No,2,2,2,2,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+45,Sales,Manager,4,Travel_Rarely,No,4,9,3,1,0,75.0,0,Low,6-10 Years,3-5 Years,Long Commute
+32,Research & Development,Laboratory Technician,1,Non-Travel,No,3,8,7,7,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,2,15,1,0,0,83.33,1,Medium,11-20 Years,0-2 Years,Short Commute
+59,Sales,Manager,3,Travel_Rarely,Yes,1,6,4,0,0,66.67,2,High,6-10 Years,3-5 Years,Short Commute
+45,Human Resources,Human Resources,1,Travel_Rarely,No,3,6,3,0,0,33.33,0,Low,6-10 Years,3-5 Years,Long Commute
+53,Sales,Sales Executive,3,Travel_Frequently,No,3,15,7,6,0,33.33,0,Low,11-20 Years,6-10 Years,Short Commute
+36,Research & Development,Laboratory Technician,2,Travel_Rarely,No,2,1,0,0,1,41.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+26,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,3,2,1,1,25.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+34,Sales,Sales Representative,1,Travel_Rarely,Yes,3,1,1,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+28,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Research Scientist,1,Travel_Frequently,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+50,Research & Development,Research Director,5,Travel_Rarely,Yes,2,8,1,7,0,66.67,2,High,6-10 Years,0-2 Years,Short Commute
+37,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,4,3,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+40,Sales,Sales Executive,2,Travel_Rarely,No,2,7,7,7,0,41.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+26,Research & Development,Research Scientist,1,Travel_Frequently,No,3,5,3,1,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+46,Research & Development,Research Director,5,Travel_Rarely,No,3,2,2,2,0,91.67,0,Low,0-2 Years,0-2 Years,Short Commute
+54,Sales,Sales Executive,3,Travel_Rarely,No,3,9,4,7,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+56,Research & Development,Research Scientist,1,Travel_Frequently,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+36,Research & Development,Manufacturing Director,3,Travel_Rarely,No,2,14,8,7,0,66.67,1,Medium,11-20 Years,6-10 Years,Long Commute
+55,Research & Development,Manager,4,Non-Travel,No,4,9,7,6,0,33.33,0,Low,6-10 Years,6-10 Years,Short Commute
+43,Sales,Sales Executive,3,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+20,Sales,Sales Representative,1,Travel_Frequently,Yes,3,2,2,0,1,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+21,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,0,1,1,25.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,16,13,1,0,33.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+51,Research & Development,Research Scientist,1,Travel_Rarely,Yes,4,10,0,2,1,50.0,1,Medium,6-10 Years,0-2 Years,Short Commute
+28,Research & Development,Healthcare Representative,3,Non-Travel,No,2,10,7,1,1,16.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,3,1,0,8.33,0,Low,3-5 Years,3-5 Years,Short Commute
+30,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,6,2,0,0,50.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+41,Research & Development,Research Scientist,1,Travel_Rarely,No,3,10,6,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Research & Development,Healthcare Representative,3,Travel_Rarely,No,2,19,9,1,0,41.67,1,Medium,11-20 Years,6-10 Years,Long Commute
+40,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,11,10,11,0,66.67,0,Low,11-20 Years,6-10 Years,Long Commute
+27,Research & Development,Laboratory Technician,1,Non-Travel,No,3,3,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+55,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,3,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+28,Research & Development,Research Scientist,2,Travel_Rarely,No,4,8,7,1,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+44,Human Resources,Human Resources,3,Travel_Rarely,No,3,20,6,3,1,41.67,0,Low,11-20 Years,6-10 Years,Short Commute
+33,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,3,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+35,Sales,Sales Executive,3,Travel_Rarely,Yes,3,8,7,4,1,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+33,Research & Development,Research Scientist,2,Travel_Frequently,No,3,13,7,3,1,33.33,0,Low,11-20 Years,6-10 Years,Long Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,4,2,2,0,58.33,1,Medium,3-5 Years,0-2 Years,Long Commute
+34,Research & Development,Healthcare Representative,2,Travel_Frequently,No,2,6,2,0,0,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+37,Sales,Sales Executive,2,Travel_Rarely,Yes,3,1,0,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+25,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,4,7,7,5,1,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,1,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,2,2,2,1,25.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+42,Research & Development,Manager,4,Travel_Rarely,No,3,22,6,13,0,66.67,0,Low,Above 20 Years,6-10 Years,Short Commute
+28,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,1,0,0,1,16.67,0,Low,0-2 Years,0-2 Years,Short Commute
+50,Sales,Sales Executive,2,Travel_Frequently,Yes,3,0,0,0,1,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Frequently,No,3,3,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+34,Research & Development,Research Scientist,1,Non-Travel,No,3,0,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+48,Research & Development,Manager,4,Non-Travel,No,2,5,4,2,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+45,Sales,Sales Executive,2,Non-Travel,No,3,15,10,4,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+52,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,8,6,4,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Sales,Sales Executive,3,Travel_Rarely,Yes,3,8,7,2,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,7,5,1,0,58.33,0,Low,6-10 Years,3-5 Years,Long Commute
+28,Research & Development,Manufacturing Director,3,Travel_Rarely,No,2,9,7,1,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+46,Sales,Manager,4,Travel_Rarely,No,3,12,9,4,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+38,Sales,Sales Executive,3,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+43,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,8,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Long Commute
+39,Research & Development,Healthcare Representative,4,Travel_Frequently,No,3,18,7,11,1,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+40,Research & Development,Research Director,5,Travel_Rarely,No,4,20,7,4,0,41.67,0,Low,11-20 Years,6-10 Years,Long Commute
+21,Research & Development,Research Scientist,1,Travel_Rarely,Yes,4,2,2,2,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Laboratory Technician,2,Non-Travel,No,2,5,4,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Non-Travel,No,3,11,9,0,0,41.67,0,Low,11-20 Years,6-10 Years,Long Commute
+31,Sales,Sales Representative,1,Travel_Frequently,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,1,5,3,0,0,16.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Frequently,No,3,5,2,0,0,91.67,0,Low,3-5 Years,0-2 Years,Long Commute
+49,Sales,Sales Executive,4,Travel_Rarely,No,3,9,8,2,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+34,Research & Development,Manufacturing Director,2,Travel_Frequently,No,2,3,2,0,0,83.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Frequently,No,2,7,5,1,0,75.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+42,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,1,0,0,0,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+29,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,2,10,7,1,0,58.33,2,High,6-10 Years,6-10 Years,Short Commute
+38,Human Resources,Human Resources,1,Travel_Rarely,No,4,7,6,5,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,3,1,0,0,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+18,Research & Development,Laboratory Technician,1,Non-Travel,No,3,0,0,0,1,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,2,0,1,16.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+41,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,1,0,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+31,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2,2,2,2,1,66.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+37,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,6,2,1,0,66.67,0,Low,6-10 Years,0-2 Years,Long Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,2,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,2,6,5,1,0,41.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+35,Human Resources,Human Resources,1,Travel_Rarely,No,1,5,4,1,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+29,Sales,Sales Executive,3,Travel_Rarely,No,1,11,8,3,1,33.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+40,Research & Development,Research Director,3,Travel_Frequently,No,2,18,7,2,0,58.33,1,Medium,11-20 Years,6-10 Years,Short Commute
+42,Sales,Sales Executive,4,Travel_Frequently,Yes,2,21,9,13,1,41.67,2,High,Above 20 Years,6-10 Years,Long Commute
+42,Sales,Sales Executive,2,Travel_Rarely,No,4,6,4,1,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,8,0,1,0,58.33,0,Low,6-10 Years,0-2 Years,Short Commute
+24,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,3,1,0,75.0,0,Low,3-5 Years,3-5 Years,Long Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,1,1,0,1,83.33,2,High,0-2 Years,0-2 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,8,7,0,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,3,10,3,1,0,41.67,0,Low,6-10 Years,3-5 Years,Short Commute
+40,Research & Development,Research Scientist,2,Travel_Frequently,Yes,1,1,1,0,0,75.0,2,High,0-2 Years,0-2 Years,Long Commute
+35,Research & Development,Manufacturing Director,3,Travel_Rarely,No,4,7,7,6,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+34,Research & Development,Healthcare Representative,2,Travel_Frequently,No,3,13,9,4,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Frequently,No,4,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+43,Sales,Sales Executive,2,Travel_Rarely,No,2,4,3,1,1,25.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+32,Sales,Sales Representative,1,Non-Travel,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+56,Research & Development,Manager,5,Travel_Rarely,No,3,5,2,4,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,10,8,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+19,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,1,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+45,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,3,2,0,0,50.0,2,High,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,14,8,3,0,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+20,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,2,2,1,0,25.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+44,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,6,4,0,1,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+53,Research & Development,Manager,5,Travel_Rarely,No,3,7,7,4,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,5,4,1,0,33.33,2,High,3-5 Years,3-5 Years,Long Commute
+22,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,0,0,0,1,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Sales,Manager,4,Travel_Rarely,No,3,26,15,15,0,33.33,0,Low,Above 20 Years,Above 10 Years,Short Commute
+44,Research & Development,Research Scientist,1,Non-Travel,No,3,0,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+33,Human Resources,Human Resources,1,Travel_Rarely,No,3,5,4,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+41,Research & Development,Research Scientist,1,Non-Travel,No,1,1,0,0,1,8.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,3,4,3,0,0,50.0,0,Low,3-5 Years,3-5 Years,Long Commute
+40,Sales,Sales Executive,2,Travel_Frequently,No,3,0,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+50,Research & Development,Manager,4,Travel_Frequently,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,6,5,3,0,50.0,0,Low,6-10 Years,3-5 Years,Long Commute
+46,Research & Development,Research Director,5,Travel_Rarely,No,3,4,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Long Commute
+35,Sales,Sales Executive,2,Travel_Rarely,Yes,3,7,7,1,0,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+24,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1,1,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+33,Sales,Sales Executive,2,Travel_Frequently,No,2,10,7,0,0,41.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,7,7,1,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Laboratory Technician,2,Travel_Rarely,No,2,10,7,8,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+44,Research & Development,Research Scientist,2,Travel_Rarely,No,3,20,11,13,0,75.0,0,Low,11-20 Years,Above 10 Years,Long Commute
+20,Sales,Sales Representative,1,Travel_Rarely,No,3,2,1,2,0,91.67,0,Low,0-2 Years,0-2 Years,Long Commute
+46,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,6,3,1,0,83.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+42,Human Resources,Human Resources,2,Non-Travel,No,4,4,3,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+60,Sales,Sales Executive,2,Travel_Rarely,Yes,3,11,7,1,0,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+32,Research & Development,Research Scientist,2,Travel_Frequently,Yes,3,8,7,0,0,83.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+36,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,3,7,7,7,0,33.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,3,14,10,4,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+40,Sales,Sales Executive,2,Travel_Rarely,No,4,5,1,1,0,33.33,0,Low,3-5 Years,0-2 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,No,3,4,3,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,11,9,5,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+42,Research & Development,Research Director,3,Travel_Frequently,Yes,3,1,0,0,0,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+35,Sales,Sales Executive,3,Non-Travel,Yes,2,13,2,4,0,58.33,2,High,11-20 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,9,7,6,0,41.67,2,High,6-10 Years,6-10 Years,Long Commute
+54,Research & Development,Manufacturing Director,3,Travel_Frequently,No,1,5,4,1,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+44,Research & Development,Research Scientist,1,Travel_Rarely,No,3,10,5,7,0,75.0,0,Low,6-10 Years,3-5 Years,Short Commute
+19,Research & Development,Research Scientist,1,Non-Travel,Yes,4,1,1,0,1,25.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+54,Research & Development,Research Director,4,Travel_Rarely,No,3,10,9,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+31,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,2,6,5,0,0,58.33,2,High,6-10 Years,3-5 Years,Long Commute
+31,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,10,9,1,0,33.33,0,Low,6-10 Years,6-10 Years,Long Commute
+59,Sales,Sales Executive,2,Travel_Rarely,No,3,6,1,0,0,75.0,0,Low,6-10 Years,0-2 Years,Short Commute
+43,Research & Development,Research Director,5,Travel_Rarely,No,3,8,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+49,Research & Development,Manager,5,Travel_Rarely,No,4,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+36,Research & Development,Research Scientist,1,Travel_Frequently,No,2,11,10,0,0,58.33,1,Medium,11-20 Years,6-10 Years,Short Commute
+48,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,0,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,3,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,6,0,1,0,66.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+48,Research & Development,Research Director,5,Travel_Rarely,No,4,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+29,Research & Development,Research Director,4,Travel_Rarely,No,2,7,7,1,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,2,1,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+44,Sales,Manager,5,Travel_Rarely,No,3,22,9,3,0,50.0,0,Low,Above 20 Years,6-10 Years,Short Commute
+33,Sales,Sales Executive,3,Travel_Rarely,Yes,3,9,8,0,0,91.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+19,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,1,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+23,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+25,Sales,Sales Representative,1,Travel_Frequently,Yes,3,1,0,1,1,66.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+26,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,8,5,2,0,66.67,2,High,6-10 Years,3-5 Years,Short Commute
+45,Sales,Manager,5,Travel_Rarely,Yes,3,24,10,1,1,8.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+55,Research & Development,Healthcare Representative,4,Non-Travel,Yes,3,33,9,15,0,66.67,1,Medium,Above 20 Years,6-10 Years,Short Commute
+21,Research & Development,Laboratory Technician,1,Travel_Frequently,No,1,2,2,2,1,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Sales,Manager,5,Travel_Rarely,No,3,11,4,0,0,58.33,0,Low,11-20 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,Yes,3,3,2,0,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+51,Sales,Manager,5,Travel_Frequently,Yes,2,29,10,11,0,50.0,2,High,Above 20 Years,6-10 Years,Short Commute
+59,Research & Development,Manufacturing Director,3,Travel_Rarely,No,2,9,7,5,0,91.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+34,Research & Development,Laboratory Technician,2,Travel_Frequently,No,4,11,8,5,0,58.33,0,Low,11-20 Years,6-10 Years,Long Commute
+28,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2,4,2,0,0,75.0,2,High,3-5 Years,0-2 Years,Short Commute
+44,Research & Development,Manager,5,Travel_Rarely,No,2,25,9,14,0,66.67,1,Medium,Above 20 Years,6-10 Years,Short Commute
+34,Human Resources,Human Resources,2,Travel_Frequently,No,4,10,9,1,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,3,2,2,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,1,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+43,Sales,Sales Executive,3,Travel_Rarely,No,4,21,7,15,0,83.33,0,Low,Above 20 Years,6-10 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,16,14,5,0,66.67,1,Medium,11-20 Years,Above 10 Years,Short Commute
+44,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,10,7,0,1,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+28,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3,2,2,2,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+51,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2,7,0,7,0,41.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+30,Research & Development,Manufacturing Director,2,Non-Travel,Yes,3,8,4,1,0,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,7,7,7,1,41.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,2,3,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+25,Research & Development,Research Scientist,1,Travel_Rarely,No,2,2,2,2,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,4,10,7,0,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+45,Research & Development,Manager,5,Travel_Frequently,No,3,0,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+39,Research & Development,Manager,4,Travel_Rarely,Yes,3,19,9,15,0,58.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+58,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Long Commute
+32,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,10,4,1,1,58.33,0,Low,6-10 Years,3-5 Years,Short Commute
+39,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,2,0,1,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+30,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,9,2,6,0,33.33,0,Low,6-10 Years,0-2 Years,Short Commute
+36,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,7,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+46,Human Resources,Human Resources,1,Travel_Rarely,No,4,7,6,5,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Laboratory Technician,2,Non-Travel,No,3,9,8,7,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+50,Research & Development,Research Director,4,Travel_Rarely,Yes,3,3,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+40,Sales,Sales Executive,3,Travel_Rarely,Yes,3,5,4,1,1,58.33,1,Medium,3-5 Years,3-5 Years,Long Commute
+52,Sales,Sales Executive,3,Travel_Rarely,Yes,2,8,7,7,1,50.0,2,High,6-10 Years,6-10 Years,Short Commute
+30,Research & Development,Manager,3,Travel_Rarely,Yes,3,9,1,0,0,50.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+39,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,8,7,1,0,33.33,0,Low,6-10 Years,6-10 Years,Long Commute
+31,Sales,Sales Executive,3,Non-Travel,Yes,2,10,8,9,0,58.33,2,High,6-10 Years,6-10 Years,Short Commute
+41,Sales,Sales Executive,2,Non-Travel,No,3,19,2,11,0,25.0,0,Low,11-20 Years,0-2 Years,Short Commute
+31,Sales,Sales Representative,1,Travel_Frequently,Yes,4,3,2,2,1,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+44,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,3,2,1,1,33.33,0,Low,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Manager,4,Non-Travel,Yes,2,20,8,2,0,75.0,2,High,11-20 Years,6-10 Years,Short Commute
+55,Research & Development,Manager,5,Travel_Rarely,No,3,19,9,9,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+56,Human Resources,Manager,5,Travel_Rarely,No,3,7,3,7,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+40,Research & Development,Research Scientist,1,Non-Travel,No,3,4,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Long Commute
+34,Research & Development,Healthcare Representative,3,Travel_Rarely,No,2,9,7,1,0,91.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+40,Research & Development,Research Scientist,2,Travel_Rarely,No,3,9,8,8,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+41,Sales,Sales Executive,2,Travel_Frequently,No,3,9,3,1,0,58.33,0,Low,6-10 Years,3-5 Years,Short Commute
+35,Research & Development,Research Scientist,2,Travel_Frequently,Yes,3,9,6,1,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+51,Human Resources,Manager,4,Travel_Rarely,Yes,3,33,9,0,0,50.0,1,Medium,Above 20 Years,6-10 Years,Short Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,3,7,7,1,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,4,10,8,9,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+25,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,3,2,1,0,83.33,1,Medium,3-5 Years,0-2 Years,Long Commute
+58,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,2,10,9,5,1,50.0,2,High,6-10 Years,6-10 Years,Short Commute
+40,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,2,Travel_Frequently,No,2,15,7,6,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+48,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,10,9,0,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,0,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+51,Research & Development,Manufacturing Director,4,Travel_Rarely,No,2,5,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+18,Research & Development,Laboratory Technician,1,Non-Travel,No,4,0,0,0,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,9,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Frequently,No,3,6,2,0,0,58.33,0,Low,6-10 Years,0-2 Years,Short Commute
+55,Sales,Sales Executive,4,Travel_Rarely,Yes,2,19,7,3,1,58.33,2,High,11-20 Years,6-10 Years,Long Commute
+56,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,3,19,16,15,0,50.0,1,Medium,11-20 Years,Above 10 Years,Long Commute
+34,Research & Development,Research Scientist,1,Non-Travel,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Long Commute
+40,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,12,11,11,0,58.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+34,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,8,7,7,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+31,Sales,Sales Representative,1,Travel_Frequently,No,4,1,0,0,1,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Frequently,Yes,2,4,2,3,1,75.0,2,High,3-5 Years,0-2 Years,Long Commute
+38,Research & Development,Research Scientist,1,Travel_Frequently,No,3,4,2,0,0,91.67,0,Low,3-5 Years,0-2 Years,Short Commute
+34,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4,14,11,4,0,83.33,0,Low,11-20 Years,Above 10 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Rarely,No,3,5,3,0,0,41.67,0,Low,3-5 Years,3-5 Years,Long Commute
+31,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,2,10,2,6,1,83.33,2,High,6-10 Years,0-2 Years,Long Commute
+39,Sales,Sales Executive,2,Travel_Rarely,Yes,4,5,4,1,0,58.33,1,Medium,3-5 Years,3-5 Years,Long Commute
+51,Sales,Sales Executive,3,Travel_Frequently,No,3,4,2,3,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+41,Research & Development,Research Scientist,2,Travel_Frequently,Yes,2,6,2,3,0,66.67,2,High,6-10 Years,0-2 Years,Long Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,6,4,1,0,75.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Frequently,No,4,5,4,1,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,Yes,2,3,2,1,0,41.67,2,High,3-5 Years,0-2 Years,Short Commute
+39,Research & Development,Healthcare Representative,3,Non-Travel,No,3,6,4,0,0,58.33,0,Low,6-10 Years,3-5 Years,Long Commute
+25,Sales,Sales Executive,2,Travel_Rarely,No,2,3,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+52,Research & Development,Manufacturing Director,4,Travel_Frequently,Yes,2,5,3,0,0,75.0,2,High,3-5 Years,3-5 Years,Long Commute
+43,Research & Development,Research Scientist,2,Travel_Rarely,Yes,1,20,7,1,0,25.0,2,High,11-20 Years,6-10 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Rarely,Yes,3,6,2,4,0,83.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,8,2,7,1,83.33,1,Medium,6-10 Years,0-2 Years,Long Commute
+26,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,3,1,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+42,Human Resources,Manager,4,Travel_Rarely,No,3,20,7,0,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+52,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1,5,4,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+37,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,3,2,0,0,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+35,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+25,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,3,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,7,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Human Resources,Human Resources,3,Travel_Rarely,No,2,10,9,0,0,16.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+49,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,4,3,1,1,8.33,0,Low,3-5 Years,3-5 Years,Long Commute
+29,Research & Development,Healthcare Representative,3,Travel_Frequently,Yes,3,8,7,7,1,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+54,Research & Development,Research Director,4,Travel_Rarely,No,2,20,7,12,0,91.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+58,Research & Development,Research Director,5,Travel_Rarely,Yes,3,9,8,1,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+55,Research & Development,Research Director,4,Travel_Rarely,No,4,7,7,0,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+36,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,4,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+31,Sales,Sales Representative,1,Travel_Frequently,No,3,1,0,0,1,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,3,3,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Research Director,4,Travel_Rarely,No,4,3,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Frequently,No,3,4,3,1,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Rarely,No,4,1,0,0,1,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,5,0,1,0,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+36,Research & Development,Laboratory Technician,2,Travel_Rarely,No,2,10,4,1,0,50.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+36,Sales,Sales Executive,2,Travel_Rarely,No,2,3,2,0,0,25.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+47,Research & Development,Research Scientist,1,Travel_Rarely,No,2,6,5,1,0,58.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+25,Sales,Sales Representative,1,Travel_Rarely,No,3,3,2,2,1,8.33,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Laboratory Technician,1,Non-Travel,No,1,6,5,1,0,58.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+56,Research & Development,Research Scientist,1,Travel_Rarely,No,4,3,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+47,Research & Development,Research Director,4,Travel_Rarely,No,4,20,17,5,0,41.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+24,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,4,0,0,75.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,2,4,3,0,0,83.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+34,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,5,4,0,0,41.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+41,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,4,2,0,0,50.0,2,High,3-5 Years,0-2 Years,Short Commute
+40,Research & Development,Laboratory Technician,2,Non-Travel,No,4,8,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+31,Sales,Sales Executive,3,Travel_Rarely,No,3,13,7,9,0,41.67,0,Low,11-20 Years,6-10 Years,Short Commute
+46,Sales,Sales Executive,3,Travel_Rarely,No,4,7,7,4,1,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+39,Research & Development,Laboratory Technician,1,Non-Travel,Yes,4,1,0,0,1,16.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+31,Research & Development,Manufacturing Director,3,Travel_Frequently,No,3,10,8,4,1,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+45,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,3,7,7,0,0,16.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+31,Human Resources,Human Resources,1,Travel_Rarely,No,3,3,2,0,0,83.33,0,Low,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,1,2,2,2,1,66.67,2,High,0-2 Years,0-2 Years,Short Commute
+45,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,4,3,1,1,0,75.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+48,Sales,Sales Executive,2,Travel_Rarely,No,3,2,2,2,0,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Human Resources,Human Resources,1,Travel_Rarely,No,3,2,2,2,1,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+40,Research & Development,Research Director,3,Non-Travel,No,3,9,8,4,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+44,Research & Development,Laboratory Technician,1,Non-Travel,No,3,5,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+53,Research & Development,Research Director,4,Travel_Rarely,No,2,9,8,8,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+49,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,3,2,1,0,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+40,Research & Development,Research Scientist,1,Travel_Rarely,No,4,3,1,1,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+44,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,2,1,0,66.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+33,Sales,Sales Executive,2,Travel_Frequently,No,3,4,3,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,13,9,3,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,2,2,1,2,0,75.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+42,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,12,9,5,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+44,Sales,Sales Executive,2,Travel_Frequently,No,2,1,0,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+30,Research & Development,Research Scientist,1,Non-Travel,No,2,1,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+57,Research & Development,Research Scientist,2,Travel_Rarely,No,2,12,9,2,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+49,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,8,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+34,Research & Development,Research Director,4,Travel_Frequently,No,2,14,8,6,0,50.0,1,Medium,11-20 Years,6-10 Years,Long Commute
+28,Sales,Sales Representative,1,Travel_Frequently,No,4,3,2,1,1,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Frequently,No,1,5,3,0,1,25.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+34,Sales,Sales Executive,2,Travel_Rarely,Yes,4,15,9,10,1,33.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+35,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+24,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2,0,0,0,1,41.67,2,High,0-2 Years,0-2 Years,Short Commute
+24,Sales,Sales Representative,1,Non-Travel,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+44,Research & Development,Manufacturing Director,3,Travel_Frequently,Yes,2,2,2,2,0,50.0,2,High,0-2 Years,0-2 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Rarely,No,3,10,7,0,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+30,Human Resources,Human Resources,1,Travel_Rarely,No,4,5,3,1,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+55,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,3,2,1,0,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+33,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+47,Sales,Sales Executive,2,Travel_Rarely,Yes,2,5,4,1,0,66.67,2,High,3-5 Years,3-5 Years,Long Commute
+28,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2,0,0,0,1,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,1,1,0,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Frequently,No,3,4,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+49,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,3,2,1,0,25.0,0,Low,3-5 Years,0-2 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,3,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+28,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,8,6,1,0,33.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+33,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,0,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+32,Research & Development,Manager,3,Travel_Rarely,No,4,5,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+54,Research & Development,Manager,4,Travel_Frequently,No,3,14,9,1,0,50.0,0,Low,11-20 Years,6-10 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,1,9,7,0,1,25.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+44,Research & Development,Research Director,4,Travel_Rarely,No,4,20,6,14,0,58.33,0,Low,11-20 Years,6-10 Years,Long Commute
+39,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,2,0,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+46,Sales,Manager,4,Travel_Rarely,No,4,13,12,5,0,66.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+35,Research & Development,Healthcare Representative,3,Travel_Rarely,No,1,11,8,3,0,66.67,1,Medium,11-20 Years,6-10 Years,Long Commute
+23,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,4,3,1,0,41.67,0,Low,3-5 Years,3-5 Years,Long Commute
+40,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1,5,4,1,1,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,3,Travel_Rarely,Yes,3,10,9,8,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+31,Research & Development,Research Scientist,1,Travel_Frequently,No,1,7,2,7,1,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+50,Research & Development,Research Director,4,Travel_Frequently,Yes,3,32,6,13,0,66.67,1,Medium,Above 20 Years,6-10 Years,Long Commute
+34,Sales,Sales Representative,1,Travel_Rarely,Yes,3,11,10,5,0,50.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+42,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+37,Research & Development,Research Scientist,2,Travel_Rarely,No,3,10,8,3,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+29,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,7,7,0,0,33.33,0,Low,6-10 Years,6-10 Years,Short Commute
+33,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,5,3,0,0,66.67,0,Low,3-5 Years,3-5 Years,Long Commute
+45,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,4,0,0,91.67,0,Low,3-5 Years,3-5 Years,Long Commute
+42,Research & Development,Healthcare Representative,3,Travel_Frequently,Yes,1,20,8,13,0,83.33,2,High,11-20 Years,6-10 Years,Short Commute
+40,Sales,Sales Executive,2,Travel_Rarely,No,4,8,4,7,0,41.67,0,Low,6-10 Years,3-5 Years,Short Commute
+33,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,3,15,14,5,0,50.0,1,Medium,11-20 Years,Above 10 Years,Long Commute
+40,Human Resources,Manager,4,Travel_Rarely,Yes,3,21,7,7,0,83.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+24,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,1,0,0,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+40,Research & Development,Healthcare Representative,2,Non-Travel,Yes,3,2,2,2,0,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+45,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,10,8,7,0,25.0,0,Low,6-10 Years,6-10 Years,Short Commute
+35,Sales,Sales Representative,1,Travel_Rarely,No,3,5,3,4,0,33.33,0,Low,3-5 Years,3-5 Years,Long Commute
+32,Research & Development,Research Scientist,2,Travel_Rarely,No,3,7,1,2,0,41.67,0,Low,6-10 Years,0-2 Years,Short Commute
+36,Sales,Sales Representative,1,Travel_Rarely,Yes,2,3,2,1,0,83.33,2,High,3-5 Years,0-2 Years,Short Commute
+48,Sales,Sales Executive,2,Travel_Rarely,No,3,8,7,7,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,2,1,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,No,1,2,2,2,0,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,2,Travel_Rarely,No,3,10,8,6,1,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Human Resources,Human Resources,2,Travel_Frequently,No,3,6,3,1,0,66.67,0,Low,6-10 Years,3-5 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,3,0,1,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,3,Travel_Rarely,No,3,4,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Long Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,1,0,0,1,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+53,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,33,7,1,1,58.33,0,Low,Above 20 Years,6-10 Years,Short Commute
+38,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,5,2,1,1,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+32,Research & Development,Research Scientist,2,Non-Travel,No,2,6,5,1,0,50.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+48,Research & Development,Research Scientist,1,Travel_Rarely,No,2,8,2,7,0,58.33,1,Medium,6-10 Years,0-2 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,1,1,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+55,Sales,Manager,5,Travel_Rarely,No,3,36,6,2,0,66.67,0,Low,Above 20 Years,6-10 Years,Long Commute
+34,Research & Development,Research Scientist,2,Travel_Rarely,No,2,2,2,2,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+26,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,3,9,8,7,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,4,3,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Long Commute
+36,Sales,Sales Executive,2,Travel_Rarely,No,3,1,0,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,10,9,1,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,5,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+39,Sales,Sales Executive,3,Travel_Rarely,No,3,7,6,7,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Healthcare Representative,2,Travel_Frequently,No,4,6,4,1,0,66.67,0,Low,6-10 Years,3-5 Years,Short Commute
+50,Sales,Manager,5,Travel_Rarely,Yes,3,1,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+23,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,91.67,0,Low,0-2 Years,0-2 Years,Short Commute
+36,Research & Development,Laboratory Technician,2,Travel_Frequently,Yes,3,3,2,0,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+42,Research & Development,Manager,5,Travel_Rarely,No,3,1,0,0,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Research & Development,Laboratory Technician,2,Travel_Rarely,No,2,10,9,6,0,75.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+34,Research & Development,Healthcare Representative,2,Travel_Frequently,No,2,8,2,7,0,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+40,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,1,0,58.33,0,Low,3-5 Years,3-5 Years,Long Commute
+43,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,6,4,0,0,75.0,0,Low,6-10 Years,3-5 Years,Long Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,0,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Sales,Manager,4,Travel_Rarely,No,1,26,0,0,0,58.33,1,Medium,Above 20 Years,0-2 Years,Short Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,1,1,0,1,58.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+22,Research & Development,Research Scientist,1,Non-Travel,Yes,2,4,2,1,0,41.67,2,High,3-5 Years,0-2 Years,Long Commute
+50,Research & Development,Healthcare Representative,4,Travel_Frequently,Yes,3,30,8,12,0,58.33,1,Medium,Above 20 Years,6-10 Years,Long Commute
+32,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,0,0,83.33,0,Low,3-5 Years,0-2 Years,Short Commute
+44,Research & Development,Research Director,5,Travel_Rarely,Yes,2,22,7,1,0,75.0,2,High,Above 20 Years,6-10 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,No,2,6,4,1,0,33.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+45,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,3,10,7,1,0,16.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+45,Sales,Sales Executive,2,Non-Travel,No,3,10,7,4,0,8.33,0,Low,6-10 Years,6-10 Years,Long Commute
+31,Sales,Sales Executive,2,Travel_Frequently,No,3,5,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,3,2,1,0,58.33,1,Medium,3-5 Years,0-2 Years,Long Commute
+34,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,9,7,7,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+49,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,9,6,1,0,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+39,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,7,7,7,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,7,7,0,0,33.33,0,Low,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Research Scientist,2,Travel_Rarely,No,3,16,15,1,0,58.33,0,Low,11-20 Years,Above 10 Years,Long Commute
+28,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,5,3,0,0,16.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+21,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Short Commute
+18,Sales,Sales Representative,1,Travel_Frequently,Yes,4,0,0,0,1,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+47,Human Resources,Manager,5,Travel_Rarely,No,3,5,2,1,0,75.0,0,Low,3-5 Years,0-2 Years,Long Commute
+39,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,10,8,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+40,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,18,15,14,0,50.0,0,Low,11-20 Years,Above 10 Years,Long Commute
+35,Research & Development,Healthcare Representative,2,Non-Travel,No,3,14,11,2,0,75.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,4,3,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+39,Research & Development,Manufacturing Director,2,Travel_Frequently,No,1,9,2,3,0,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+45,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,10,7,3,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,4,5,4,0,0,75.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+35,Sales,Sales Executive,3,Travel_Rarely,No,3,13,12,6,1,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+37,Research & Development,Research Scientist,1,Travel_Rarely,No,1,8,4,7,0,33.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+40,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,2,4,2,3,0,83.33,2,High,3-5 Years,0-2 Years,Long Commute
+44,Human Resources,Human Resources,2,Travel_Frequently,Yes,3,10,7,0,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+48,Research & Development,Manager,4,Travel_Frequently,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Rarely,Yes,2,2,2,2,1,50.0,2,High,0-2 Years,0-2 Years,Long Commute
+24,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,6,3,1,0,58.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Frequently,No,2,4,2,1,0,83.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+40,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1,4,2,0,1,25.0,2,High,3-5 Years,0-2 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Rarely,No,3,5,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,3,2,0,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+25,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,7,7,0,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+39,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,5,4,1,0,66.67,0,Low,3-5 Years,3-5 Years,Long Commute
+49,Research & Development,Research Director,4,Travel_Rarely,No,3,4,2,1,0,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+50,Research & Development,Research Director,3,Travel_Rarely,No,3,14,11,1,0,50.0,0,Low,11-20 Years,Above 10 Years,Long Commute
+20,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Research Scientist,2,Travel_Rarely,No,3,11,8,7,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,3,1,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+49,Research & Development,Healthcare Representative,4,Travel_Rarely,Yes,3,15,11,2,0,50.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Non-Travel,No,3,3,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,5,4,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+54,Research & Development,Manager,4,Travel_Rarely,No,3,10,8,4,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+43,Research & Development,Research Director,4,Travel_Rarely,No,3,14,10,6,0,41.67,0,Low,11-20 Years,6-10 Years,Long Commute
+35,Sales,Sales Executive,2,Travel_Frequently,Yes,4,11,9,6,1,66.67,1,Medium,11-20 Years,6-10 Years,Long Commute
+38,Research & Development,Research Scientist,2,Travel_Frequently,No,4,13,11,2,0,91.67,0,Low,11-20 Years,Above 10 Years,Short Commute
+29,Sales,Sales Executive,2,Travel_Rarely,Yes,2,10,0,0,0,25.0,2,High,6-10 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,No,3,6,2,0,0,83.33,0,Low,6-10 Years,0-2 Years,Short Commute
+32,Research & Development,Research Scientist,2,Travel_Rarely,No,2,9,5,1,0,66.67,1,Medium,6-10 Years,3-5 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,3,10,0,0,0,41.67,0,Low,6-10 Years,0-2 Years,Short Commute
+49,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,2,2,2,0,50.0,2,High,0-2 Years,0-2 Years,Long Commute
+38,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,4,3,3,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+47,Sales,Manager,4,Travel_Rarely,No,3,3,2,1,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+49,Research & Development,Manager,4,Travel_Rarely,No,3,8,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+41,Sales,Sales Executive,3,Travel_Rarely,Yes,3,2,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+20,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,0,0,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Non-Travel,Yes,3,6,5,1,0,75.0,1,Medium,6-10 Years,3-5 Years,Long Commute
+36,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,3,2,0,0,41.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+44,Human Resources,Human Resources,1,Travel_Rarely,Yes,3,2,2,2,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+23,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,5,4,1,1,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+38,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,0,0,0,0,83.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+53,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,4,3,1,0,75.0,0,Low,3-5 Years,3-5 Years,Long Commute
+48,Sales,Sales Representative,1,Travel_Frequently,Yes,3,9,7,7,1,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+32,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,1,0,0,1,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+26,Research & Development,Laboratory Technician,1,Non-Travel,No,3,7,7,5,0,83.33,0,Low,6-10 Years,6-10 Years,Short Commute
+55,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,1,0,41.67,0,Low,3-5 Years,0-2 Years,Long Commute
+34,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4,15,10,4,0,58.33,0,Low,11-20 Years,6-10 Years,Short Commute
+60,Research & Development,Healthcare Representative,3,Travel_Rarely,No,4,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,14,11,2,0,66.67,0,Low,11-20 Years,Above 10 Years,Long Commute
+37,Sales,Sales Executive,2,Travel_Frequently,No,2,6,3,1,0,58.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,No,3,10,9,8,0,50.0,0,Low,6-10 Years,6-10 Years,Long Commute
+23,Sales,Sales Representative,1,Travel_Rarely,Yes,3,3,2,0,1,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+44,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,3,8,7,6,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Frequently,Yes,4,5,4,1,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+43,Sales,Sales Executive,2,Travel_Rarely,Yes,3,10,9,8,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+24,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,3,0,0,83.33,0,Low,3-5 Years,3-5 Years,Short Commute
+41,Sales,Sales Executive,3,Travel_Rarely,No,3,10,8,8,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,3,1,0,75.0,0,Low,3-5 Years,3-5 Years,Short Commute
+36,Sales,Sales Representative,2,Travel_Rarely,No,2,13,7,6,0,75.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+45,Research & Development,Healthcare Representative,3,Non-Travel,No,2,23,15,14,0,66.67,1,Medium,Above 20 Years,Above 10 Years,Short Commute
+24,Human Resources,Human Resources,1,Travel_Rarely,No,3,1,0,0,1,58.33,0,Low,0-2 Years,0-2 Years,Long Commute
+47,Sales,Sales Executive,4,Travel_Frequently,No,1,23,5,14,1,50.0,1,Medium,Above 20 Years,3-5 Years,Short Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,3,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Long Commute
+45,Research & Development,Research Director,4,Travel_Rarely,No,3,21,6,8,0,58.33,0,Low,Above 20 Years,6-10 Years,Long Commute
+32,Research & Development,Research Scientist,1,Travel_Frequently,No,2,5,2,1,0,33.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,5,2,0,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+41,Human Resources,Human Resources,2,Non-Travel,No,3,3,2,1,0,33.33,0,Low,3-5 Years,0-2 Years,Short Commute
+40,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,1,0,0,0,33.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+24,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,6,2,1,0,33.33,0,Low,6-10 Years,0-2 Years,Long Commute
+46,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,10,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+35,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,7,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Long Commute
+30,Research & Development,Research Scientist,1,Travel_Rarely,No,2,10,0,0,0,58.33,1,Medium,6-10 Years,0-2 Years,Long Commute
+47,Sales,Sales Executive,2,Non-Travel,No,1,1,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+46,Sales,Sales Executive,3,Travel_Rarely,Yes,2,10,6,0,0,66.67,2,High,6-10 Years,6-10 Years,Short Commute
+36,Sales,Sales Executive,2,Travel_Rarely,Yes,3,2,2,2,1,25.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+32,Sales,Sales Executive,2,Travel_Rarely,No,3,0,0,0,1,16.67,0,Low,0-2 Years,0-2 Years,Short Commute
+23,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1,3,2,1,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Manufacturing Director,2,Travel_Frequently,No,2,5,4,1,0,91.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+39,Research & Development,Laboratory Technician,2,Non-Travel,Yes,3,9,8,5,0,91.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+32,Sales,Sales Executive,3,Travel_Rarely,No,1,4,3,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Long Commute
+40,Sales,Manager,5,Travel_Rarely,No,2,21,8,12,0,41.67,1,Medium,Above 20 Years,6-10 Years,Short Commute
+45,Human Resources,Human Resources,3,Travel_Rarely,No,4,5,0,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+30,Research & Development,Research Scientist,1,Travel_Frequently,No,3,9,7,0,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+24,Human Resources,Human Resources,1,Travel_Frequently,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+30,Human Resources,Human Resources,1,Travel_Frequently,No,2,4,2,1,1,66.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,3,5,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,2,6,2,1,0,75.0,1,Medium,6-10 Years,0-2 Years,Short Commute
+29,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,2,1,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+29,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,4,3,2,0,0,91.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+30,Sales,Sales Executive,3,Travel_Rarely,No,3,7,7,1,0,25.0,0,Low,6-10 Years,6-10 Years,Long Commute
+34,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,5,0,1,0,75.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Non-Travel,No,2,11,7,1,0,75.0,1,Medium,11-20 Years,6-10 Years,Short Commute
+49,Sales,Sales Executive,2,Travel_Rarely,No,4,5,1,0,0,83.33,0,Low,3-5 Years,0-2 Years,Long Commute
+33,Sales,Sales Executive,3,Travel_Rarely,Yes,2,0,0,0,1,33.33,2,High,0-2 Years,0-2 Years,Long Commute
+38,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2,6,1,0,0,41.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+31,Sales,Sales Executive,3,Travel_Rarely,No,3,1,0,0,1,33.33,0,Low,0-2 Years,0-2 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,3,1,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+30,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,7,0,1,0,75.0,0,Low,6-10 Years,0-2 Years,Long Commute
+32,Research & Development,Research Scientist,1,Non-Travel,No,3,7,7,0,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,1,0,1,0,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+43,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,1,0,0,1,66.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+42,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,5,3,0,0,41.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+55,Research & Development,Research Director,5,Travel_Rarely,No,3,1,0,0,0,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+33,Research & Development,Research Scientist,2,Non-Travel,No,2,9,8,1,0,75.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+41,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,3,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,2,Non-Travel,Yes,3,15,14,0,0,75.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+53,Research & Development,Manufacturing Director,4,Non-Travel,Yes,2,3,2,0,0,50.0,2,High,3-5 Years,0-2 Years,Short Commute
+43,Human Resources,Human Resources,1,Travel_Rarely,No,3,9,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,2,2,2,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+21,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,1,1,41.67,0,Low,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,5,4,0,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+22,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,1,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,No,3,12,7,5,0,33.33,0,Low,11-20 Years,6-10 Years,Long Commute
+51,Research & Development,Manager,3,Travel_Rarely,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+37,Sales,Sales Executive,2,Travel_Rarely,No,3,5,2,0,0,25.0,0,Low,3-5 Years,0-2 Years,Short Commute
+46,Research & Development,Research Director,5,Travel_Rarely,Yes,3,2,1,2,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+36,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,3,12,8,5,0,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+44,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2,5,3,2,1,58.33,2,High,3-5 Years,3-5 Years,Short Commute
+37,Human Resources,Human Resources,2,Travel_Rarely,No,2,10,0,4,0,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Rarely,Yes,3,10,7,7,1,83.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+33,Research & Development,Research Scientist,1,Travel_Rarely,No,3,10,8,7,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,4,5,3,0,0,75.0,0,Low,3-5 Years,3-5 Years,Short Commute
+39,Research & Development,Research Director,3,Travel_Rarely,No,3,4,3,2,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+46,Sales,Sales Executive,2,Non-Travel,No,3,2,2,2,0,41.67,0,Low,0-2 Years,0-2 Years,Long Commute
+40,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,4,3,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+42,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,0,0,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+35,Research & Development,Manufacturing Director,2,Non-Travel,No,3,7,7,1,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+38,Human Resources,Human Resources,1,Non-Travel,No,3,11,10,3,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+34,Research & Development,Laboratory Technician,2,Travel_Frequently,No,2,7,1,0,1,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+37,Research & Development,Manufacturing Director,2,Travel_Rarely,No,1,10,3,0,1,50.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+39,Sales,Sales Executive,2,Travel_Frequently,No,3,2,1,2,0,83.33,0,Low,0-2 Years,0-2 Years,Long Commute
+43,Research & Development,Research Scientist,1,Non-Travel,No,2,3,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Short Commute
+41,Research & Development,Healthcare Representative,2,Travel_Rarely,No,1,3,2,1,0,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+41,Sales,Sales Executive,3,Travel_Rarely,Yes,4,22,14,13,0,75.0,1,Medium,Above 20 Years,Above 10 Years,Short Commute
+30,Research & Development,Manufacturing Director,3,Travel_Rarely,No,3,7,7,0,0,41.67,0,Low,6-10 Years,6-10 Years,Short Commute
+26,Human Resources,Human Resources,1,Travel_Rarely,Yes,3,5,1,1,1,66.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+46,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4,9,7,3,1,75.0,0,Low,6-10 Years,6-10 Years,Long Commute
+40,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,5,3,0,0,83.33,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,10,8,4,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+58,Sales,Manager,4,Non-Travel,No,2,16,9,14,0,58.33,1,Medium,11-20 Years,6-10 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,5,4,0,0,33.33,0,Low,3-5 Years,3-5 Years,Long Commute
+47,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,3,22,11,14,0,50.0,1,Medium,Above 20 Years,Above 10 Years,Short Commute
+40,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,7,4,7,0,33.33,0,Low,6-10 Years,3-5 Years,Long Commute
+54,Research & Development,Research Scientist,2,Travel_Rarely,No,2,7,1,1,0,75.0,1,Medium,6-10 Years,0-2 Years,Short Commute
+31,Sales,Sales Executive,3,Travel_Frequently,No,3,3,2,2,0,41.67,0,Low,3-5 Years,0-2 Years,Short Commute
+28,Research & Development,Research Scientist,1,Travel_Rarely,No,3,3,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+38,Sales,Sales Representative,2,Travel_Rarely,Yes,2,4,2,0,0,33.33,2,High,3-5 Years,0-2 Years,Short Commute
+26,Sales,Sales Executive,2,Travel_Rarely,No,3,5,3,1,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+58,Research & Development,Research Director,4,Travel_Frequently,Yes,3,2,2,2,0,41.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+18,Research & Development,Research Scientist,1,Non-Travel,No,1,0,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+31,Human Resources,Human Resources,1,Travel_Rarely,No,3,1,0,0,1,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+29,Human Resources,Human Resources,1,Travel_Rarely,Yes,3,2,2,2,1,33.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+45,Sales,Sales Executive,2,Non-Travel,No,4,8,7,5,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+36,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,1,0,0,0,75.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+43,Sales,Sales Executive,2,Travel_Frequently,No,3,7,7,7,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2,5,4,0,0,83.33,2,High,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Frequently,No,4,11,8,3,0,75.0,0,Low,11-20 Years,6-10 Years,Long Commute
+32,Sales,Sales Executive,2,Travel_Frequently,No,4,0,0,0,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Research Scientist,1,Non-Travel,No,2,6,3,3,0,58.33,1,Medium,6-10 Years,3-5 Years,Short Commute
+47,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,2,2,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+46,Research & Development,Manufacturing Director,3,Travel_Rarely,No,2,9,8,4,0,83.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+28,Human Resources,Human Resources,1,Non-Travel,No,3,3,2,2,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+29,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,7,0,1,0,66.67,0,Low,6-10 Years,0-2 Years,Long Commute
+42,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,0,0,0,0,83.33,0,Low,0-2 Years,0-2 Years,Short Commute
+32,Sales,Sales Executive,2,Travel_Rarely,Yes,2,2,2,2,1,50.0,2,High,0-2 Years,0-2 Years,Short Commute
+46,Sales,Sales Executive,4,Travel_Rarely,No,3,19,17,2,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+27,Sales,Sales Representative,2,Travel_Rarely,No,3,9,8,5,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+29,Human Resources,Human Resources,1,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+43,Research & Development,Manager,5,Travel_Rarely,No,3,16,12,6,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+48,Research & Development,Research Director,5,Travel_Rarely,No,3,22,10,12,0,66.67,0,Low,Above 20 Years,6-10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2,1,0,1,1,66.67,2,High,0-2 Years,0-2 Years,Long Commute
+46,Sales,Sales Executive,3,Travel_Rarely,No,3,8,7,0,1,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Research Scientist,1,Travel_Frequently,No,2,7,6,7,0,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+39,Research & Development,Research Scientist,2,Travel_Rarely,No,3,2,2,2,0,75.0,0,Low,0-2 Years,0-2 Years,Long Commute
+55,Research & Development,Research Scientist,1,Travel_Rarely,No,4,5,2,0,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+28,Sales,Sales Representative,1,Travel_Rarely,No,3,1,0,0,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+30,Sales,Sales Representative,1,Travel_Rarely,No,2,1,0,0,1,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+22,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,1,0,0,1,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,2,Travel_Rarely,Yes,3,10,9,1,0,33.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+31,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3,10,8,0,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+34,Sales,Sales Executive,3,Travel_Rarely,Yes,3,5,3,1,0,83.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,3,2,1,0,50.0,0,Low,3-5 Years,0-2 Years,Short Commute
+37,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3,5,3,0,0,58.33,1,Medium,3-5 Years,3-5 Years,Short Commute
+35,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,3,2,0,0,66.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+45,Research & Development,Manufacturing Director,2,Travel_Rarely,No,2,9,8,3,0,66.67,1,Medium,6-10 Years,6-10 Years,Long Commute
+36,Human Resources,Human Resources,2,Travel_Frequently,No,2,10,1,0,0,66.67,1,Medium,6-10 Years,0-2 Years,Short Commute
+40,Research & Development,Manager,4,Travel_Rarely,No,3,19,7,11,0,16.67,0,Low,11-20 Years,6-10 Years,Short Commute
+26,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2,1,0,1,0,50.0,2,High,0-2 Years,0-2 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Rarely,No,2,8,7,0,0,50.0,1,Medium,6-10 Years,6-10 Years,Short Commute
+48,Research & Development,Manager,4,Travel_Frequently,No,3,22,17,4,0,75.0,0,Low,Above 20 Years,Above 10 Years,Long Commute
+44,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3,2,0,2,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+34,Research & Development,Research Scientist,1,Non-Travel,Yes,3,5,2,3,1,33.33,1,Medium,3-5 Years,0-2 Years,Long Commute
+56,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,4,2,1,1,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+36,Sales,Sales Executive,2,Travel_Rarely,No,1,4,2,1,0,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+41,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,1,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+42,Research & Development,Research Director,3,Travel_Rarely,No,4,13,7,5,0,41.67,0,Low,11-20 Years,6-10 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Rarely,Yes,3,5,2,1,0,83.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+34,Sales,Sales Executive,2,Travel_Rarely,Yes,2,4,2,0,0,75.0,2,High,3-5 Years,0-2 Years,Short Commute
+31,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,2,2,2,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+26,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3,7,7,7,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+45,Research & Development,Healthcare Representative,2,Travel_Frequently,No,3,4,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+33,Sales,Sales Executive,2,Travel_Rarely,No,2,10,4,0,0,50.0,1,Medium,6-10 Years,3-5 Years,Short Commute
+28,Sales,Sales Executive,2,Travel_Frequently,Yes,3,7,7,0,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+29,Sales,Sales Representative,1,Travel_Frequently,No,3,1,0,0,1,66.67,0,Low,0-2 Years,0-2 Years,Long Commute
+39,Sales,Sales Executive,2,Non-Travel,No,3,3,2,1,0,33.33,0,Low,3-5 Years,0-2 Years,Long Commute
+27,Research & Development,Research Scientist,1,Travel_Rarely,No,2,5,3,1,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+34,Research & Development,Research Scientist,2,Travel_Frequently,Yes,3,15,10,6,0,58.33,1,Medium,11-20 Years,6-10 Years,Long Commute
+28,Sales,Sales Executive,2,Travel_Rarely,Yes,3,2,0,2,1,83.33,1,Medium,0-2 Years,0-2 Years,Long Commute
+47,Research & Development,Research Scientist,2,Non-Travel,No,4,8,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+56,Sales,Sales Executive,2,Travel_Rarely,No,3,0,0,0,0,50.0,0,Low,0-2 Years,0-2 Years,Long Commute
+39,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,10,0,7,0,41.67,0,Low,6-10 Years,0-2 Years,Short Commute
+38,Research & Development,Research Scientist,2,Travel_Frequently,Yes,3,20,11,0,0,58.33,1,Medium,11-20 Years,Above 10 Years,Short Commute
+58,Sales,Manager,4,Travel_Rarely,Yes,2,1,0,0,0,83.33,2,High,0-2 Years,0-2 Years,Long Commute
+32,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3,4,1,0,1,41.67,1,Medium,3-5 Years,0-2 Years,Short Commute
+38,Research & Development,Research Scientist,1,Travel_Rarely,No,4,5,2,0,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+49,Research & Development,Research Director,5,Travel_Frequently,No,3,5,4,4,0,75.0,0,Low,3-5 Years,3-5 Years,Short Commute
+42,Sales,Sales Executive,2,Travel_Rarely,Yes,3,0,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Long Commute
+27,Human Resources,Human Resources,1,Travel_Frequently,No,3,1,0,0,1,16.67,0,Low,0-2 Years,0-2 Years,Long Commute
+35,Sales,Sales Executive,2,Travel_Rarely,No,1,5,3,0,0,50.0,1,Medium,3-5 Years,3-5 Years,Long Commute
+28,Research & Development,Research Scientist,1,Non-Travel,No,2,5,3,1,0,66.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+31,Research & Development,Research Scientist,1,Non-Travel,Yes,4,4,2,2,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Laboratory Technician,1,Non-Travel,No,3,5,4,0,0,41.67,0,Low,3-5 Years,3-5 Years,Short Commute
+34,Sales,Sales Executive,3,Travel_Rarely,No,2,14,8,2,0,41.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+34,Sales,Sales Executive,3,Travel_Rarely,No,2,8,7,1,0,75.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+26,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,7,7,7,0,58.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+29,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,5,3,0,0,16.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+32,Research & Development,Healthcare Representative,2,Non-Travel,No,3,5,1,1,0,66.67,0,Low,3-5 Years,0-2 Years,Long Commute
+31,Research & Development,Research Scientist,2,Travel_Frequently,No,3,10,8,8,0,33.33,0,Low,6-10 Years,6-10 Years,Short Commute
+28,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,4,1,0,1,50.0,1,Medium,3-5 Years,0-2 Years,Long Commute
+38,Sales,Sales Representative,1,Travel_Rarely,No,2,1,0,0,0,8.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+35,Sales,Sales Executive,2,Travel_Rarely,Yes,3,10,8,0,0,83.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+27,Sales,Sales Executive,2,Travel_Rarely,No,3,7,7,0,0,66.67,0,Low,6-10 Years,6-10 Years,Short Commute
+32,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3,1,0,0,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+31,Sales,Sales Executive,2,Travel_Frequently,Yes,3,10,7,0,1,58.33,1,Medium,6-10 Years,6-10 Years,Long Commute
+53,Sales,Sales Executive,3,Travel_Rarely,Yes,2,2,2,2,1,25.0,2,High,0-2 Years,0-2 Years,Long Commute
+54,Research & Development,Research Scientist,2,Travel_Rarely,No,2,4,3,2,0,50.0,1,Medium,3-5 Years,3-5 Years,Short Commute
+33,Research & Development,Healthcare Representative,2,Travel_Frequently,No,3,9,7,2,0,75.0,0,Low,6-10 Years,6-10 Years,Short Commute
+43,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,10,9,0,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+38,Human Resources,Human Resources,1,Travel_Frequently,Yes,3,6,2,1,0,58.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+55,Human Resources,Manager,5,Travel_Rarely,Yes,3,10,9,1,0,50.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+31,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,1,0,0,0,66.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+39,Sales,Sales Executive,4,Travel_Rarely,No,3,20,8,11,0,25.0,0,Low,11-20 Years,6-10 Years,Long Commute
+42,Research & Development,Research Scientist,2,Non-Travel,No,3,20,9,3,0,75.0,0,Low,11-20 Years,6-10 Years,Long Commute
+31,Research & Development,Research Director,3,Non-Travel,No,4,11,7,4,0,66.67,0,Low,11-20 Years,6-10 Years,Short Commute
+54,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,5,2,1,0,58.33,1,Medium,3-5 Years,0-2 Years,Short Commute
+24,Research & Development,Healthcare Representative,2,Travel_Rarely,No,2,4,3,1,0,41.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+23,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4,5,2,1,0,83.33,0,Low,3-5 Years,0-2 Years,Long Commute
+40,Research & Development,Laboratory Technician,2,Travel_Frequently,No,4,10,9,9,0,58.33,0,Low,6-10 Years,6-10 Years,Long Commute
+40,Sales,Sales Executive,2,Travel_Rarely,No,3,11,8,5,0,50.0,0,Low,11-20 Years,6-10 Years,Short Commute
+25,Human Resources,Human Resources,1,Travel_Rarely,No,3,2,0,1,0,58.33,0,Low,0-2 Years,0-2 Years,Short Commute
+30,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,12,8,1,0,66.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+25,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2,2,2,0,0,75.0,2,High,0-2 Years,0-2 Years,Short Commute
+47,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,17,14,12,0,41.67,0,Low,11-20 Years,Above 10 Years,Long Commute
+33,Research & Development,Laboratory Technician,1,Non-Travel,No,2,1,1,0,0,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,3,15,13,5,0,50.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+31,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,1,0,50.0,0,Low,0-2 Years,0-2 Years,Short Commute
+38,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,8,3,7,0,50.0,0,Low,6-10 Years,3-5 Years,Short Commute
+42,Research & Development,Research Scientist,2,Travel_Rarely,Yes,2,4,3,1,0,58.33,2,High,3-5 Years,3-5 Years,Long Commute
+41,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,3,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+47,Research & Development,Research Director,3,Non-Travel,No,1,13,8,5,0,41.67,1,Medium,11-20 Years,6-10 Years,Short Commute
+35,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3,2,2,2,0,75.0,1,Medium,0-2 Years,0-2 Years,Long Commute
+22,Research & Development,Research Scientist,1,Travel_Rarely,No,4,3,2,1,0,83.33,0,Low,3-5 Years,0-2 Years,Short Commute
+35,Research & Development,Research Scientist,2,Travel_Rarely,No,3,10,7,0,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+33,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,3,9,7,8,0,50.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+32,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3,6,2,4,0,50.0,0,Low,6-10 Years,0-2 Years,Long Commute
+40,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2,1,0,0,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+32,Sales,Sales Representative,1,Travel_Rarely,No,3,2,2,2,0,33.33,0,Low,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Research Scientist,2,Travel_Rarely,No,3,7,7,1,0,41.67,0,Low,6-10 Years,6-10 Years,Long Commute
+38,Research & Development,Research Director,3,Travel_Rarely,No,3,18,16,1,0,25.0,0,Low,11-20 Years,Above 10 Years,Short Commute
+32,Sales,Sales Executive,3,Travel_Rarely,No,3,14,10,5,0,75.0,0,Low,11-20 Years,6-10 Years,Short Commute
+37,Research & Development,Research Director,3,Travel_Rarely,Yes,3,16,11,6,0,66.67,1,Medium,11-20 Years,Above 10 Years,Short Commute
+25,Sales,Sales Executive,2,Travel_Rarely,Yes,2,5,3,0,0,41.67,2,High,3-5 Years,3-5 Years,Short Commute
+52,Sales,Sales Representative,1,Non-Travel,No,2,9,8,0,0,50.0,1,Medium,6-10 Years,6-10 Years,Long Commute
+44,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3,4,3,1,0,66.67,1,Medium,3-5 Years,3-5 Years,Short Commute
+21,Sales,Sales Representative,1,Travel_Rarely,Yes,3,2,2,1,0,58.33,1,Medium,0-2 Years,0-2 Years,Short Commute
+39,Research & Development,Manager,5,Non-Travel,No,2,6,0,1,0,83.33,1,Medium,6-10 Years,0-2 Years,Short Commute
+23,Sales,Sales Representative,1,Travel_Frequently,No,2,1,0,1,1,41.67,1,Medium,0-2 Years,0-2 Years,Short Commute
+36,Sales,Sales Executive,3,Travel_Rarely,No,3,9,7,3,0,50.0,0,Low,6-10 Years,6-10 Years,Short Commute
+36,Research & Development,Manufacturing Director,2,Travel_Frequently,No,3,4,2,0,0,58.33,0,Low,3-5 Years,0-2 Years,Short Commute
+56,Research & Development,Healthcare Representative,2,Non-Travel,No,2,13,12,1,0,50.0,1,Medium,11-20 Years,Above 10 Years,Short Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,Yes,4,2,2,2,1,50.0,1,Medium,0-2 Years,0-2 Years,Short Commute
+42,Research & Development,Manager,5,Travel_Rarely,No,2,22,6,4,0,33.33,1,Medium,Above 20 Years,6-10 Years,Short Commute
+56,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1,10,9,9,1,83.33,1,Medium,6-10 Years,6-10 Years,Short Commute
+41,Research & Development,Manufacturing Director,4,Travel_Rarely,No,3,20,7,0,0,33.33,0,Low,11-20 Years,6-10 Years,Long Commute
+34,Sales,Sales Executive,2,Travel_Rarely,No,3,8,7,1,0,75.0,0,Low,6-10 Years,6-10 Years,Long Commute
+36,Sales,Sales Executive,2,Non-Travel,No,2,15,12,11,0,50.0,1,Medium,11-20 Years,Above 10 Years,Long Commute
+41,Sales,Sales Executive,2,Travel_Rarely,No,3,5,4,0,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
+32,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,2,1,0,66.67,0,Low,3-5 Years,0-2 Years,Short Commute
+35,Human Resources,Human Resources,3,Travel_Rarely,Yes,3,9,0,1,0,75.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+38,Sales,Sales Executive,2,Travel_Rarely,No,3,10,7,1,0,58.33,0,Low,6-10 Years,6-10 Years,Short Commute
+50,Sales,Sales Executive,2,Travel_Frequently,No,3,6,3,0,1,66.67,0,Low,6-10 Years,3-5 Years,Short Commute
+36,Sales,Sales Executive,2,Travel_Rarely,No,2,6,3,0,0,41.67,1,Medium,6-10 Years,3-5 Years,Long Commute
+45,Sales,Sales Executive,2,Travel_Rarely,No,3,5,3,0,0,75.0,0,Low,3-5 Years,3-5 Years,Long Commute
+40,Research & Development,Research Scientist,1,Travel_Rarely,No,3,2,2,2,0,66.67,0,Low,0-2 Years,0-2 Years,Short Commute
+35,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,4,10,2,0,0,75.0,1,Medium,6-10 Years,0-2 Years,Long Commute
+40,Research & Development,Research Scientist,1,Travel_Rarely,No,3,5,3,0,0,58.33,0,Low,3-5 Years,3-5 Years,Short Commute
+35,Research & Development,Research Scientist,1,Travel_Rarely,No,3,4,3,1,0,66.67,0,Low,3-5 Years,3-5 Years,Short Commute
+29,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,3,4,3,0,0,41.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+29,Research & Development,Research Scientist,1,Travel_Rarely,No,1,5,4,0,0,41.67,1,Medium,3-5 Years,3-5 Years,Long Commute
+50,Sales,Sales Executive,3,Travel_Rarely,Yes,3,3,2,2,1,41.67,1,Medium,3-5 Years,0-2 Years,Long Commute
+39,Sales,Sales Executive,4,Travel_Rarely,No,2,20,9,9,0,41.67,1,Medium,11-20 Years,6-10 Years,Long Commute
+31,Research & Development,Manufacturing Director,2,Non-Travel,No,3,9,4,1,0,33.33,0,Low,6-10 Years,3-5 Years,Short Commute
+26,Sales,Sales Representative,1,Travel_Rarely,No,3,4,2,0,0,75.0,0,Low,3-5 Years,0-2 Years,Short Commute
+36,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3,5,2,0,0,83.33,0,Low,3-5 Years,0-2 Years,Long Commute
+39,Research & Development,Healthcare Representative,3,Travel_Rarely,No,3,7,7,1,0,33.33,0,Low,6-10 Years,6-10 Years,Short Commute
+27,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,3,6,2,0,0,50.0,1,Medium,6-10 Years,0-2 Years,Short Commute
+49,Sales,Sales Executive,2,Travel_Frequently,No,2,9,6,0,0,66.67,1,Medium,6-10 Years,6-10 Years,Short Commute
+34,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4,4,3,1,0,50.0,0,Low,3-5 Years,3-5 Years,Short Commute
